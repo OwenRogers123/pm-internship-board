@@ -1901,7 +1901,7 @@
 },
 "Capital de Recherche Tower": {
 "size": null,
-"checked": 1793302238
+"checked": 1795901937
 },
 "Capstone Investment Advisors": {
 "size": "201-500",
@@ -1942,6 +1942,10 @@
 "Carnegie Mellon University": {
 "size": "11-50",
 "checked": 1794682855
+},
+"Carpenter Technology": {
+"size": "1,001-5,000",
+"checked": 1795901937
 },
 "Carrier Global": {
 "size": "10,001+",
@@ -2185,7 +2189,7 @@
 },
 "Cisive": {
 "size": null,
-"checked": 1793128856
+"checked": 1795901937
 },
 "Citadel": {
 "size": "5,001-10,000",
@@ -2202,6 +2206,10 @@
 "Citizens Financial Group": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"City Utilities of Springfield": {
+"size": "501-1,000",
+"checked": 1795901937
 },
 "City and County of San Francisco": {
 "size": "10,001+",
@@ -3761,7 +3769,7 @@
 },
 "Florida Atlantic University": {
 "size": null,
-"checked": 1793302238
+"checked": 1795901937
 },
 "Flow Traders": {
 "size": "501-1,000",
@@ -4983,6 +4991,10 @@
 "size": "501-1,000",
 "checked": 1790488033
 },
+"Intercept": {
+"size": "51-200",
+"checked": 1795901937
+},
 "Interco": {
 "size": null,
 "checked": 1795733700
@@ -5737,7 +5749,7 @@
 },
 "Lunar Energy": {
 "size": null,
-"checked": 1793302238
+"checked": 1795901937
 },
 "Lunar Outpost": {
 "size": "51-200",
@@ -6170,6 +6182,10 @@
 "Miami University": {
 "size": "11-50",
 "checked": 1790532964
+},
+"Michaels Stores": {
+"size": "10,001+",
+"checked": 1795901937
 },
 "Michelin": {
 "size": "10,001+",
@@ -6815,6 +6831,10 @@
 "size": "1,001-5,000",
 "checked": 1790368289
 },
+"ODL": {
+"size": "501-1,000",
+"checked": 1795901937
+},
 "OH.io": {
 "size": "11-50",
 "checked": 1790488033
@@ -7264,8 +7284,8 @@
 "checked": 1790709393
 },
 "Pernod Ricard, cr\u00e9ateurs de convivialit\u00e9": {
-"size": null,
-"checked": 1793302238
+"size": "10,001+",
+"checked": 1795901937
 },
 "Perpay": {
 "size": "51-200",
@@ -7943,6 +7963,10 @@
 "size": "51-200",
 "checked": 1790368289
 },
+"Revelyst": {
+"size": "1,001-5,000",
+"checked": 1795901937
+},
 "Revvity": {
 "size": "1,001-5,000",
 "checked": 1790488033
@@ -8523,6 +8547,10 @@
 "size": "51-200",
 "checked": 1790488033
 },
+"Servco": {
+"size": "201-500",
+"checked": 1795901937
+},
 "Service Corporation International": {
 "size": "5,001-10,000",
 "checked": 1790488253
@@ -8949,7 +8977,7 @@
 },
 "St. Luke's University Health Network": {
 "size": null,
-"checked": 1793215632
+"checked": 1795901937
 },
 "StackAV": {
 "size": "201-500",
@@ -9481,7 +9509,7 @@
 },
 "The Hartford ": {
 "size": null,
-"checked": 1793128856
+"checked": 1795901937
 },
 "The Home Depot": {
 "size": "10,001+",
@@ -9497,7 +9525,7 @@
 },
 "The New School": {
 "size": null,
-"checked": 1790532964
+"checked": 1795901937
 },
 "The New York Times": {
 "size": "10,001+",
@@ -9755,6 +9783,10 @@
 "size": null,
 "checked": 1790488033
 },
+"Trinzic": {
+"size": "11-50",
+"checked": 1795901937
+},
 "TripAdvisor": {
 "size": "51-200",
 "checked": 1790488033
@@ -9985,7 +10017,7 @@
 },
 "University of Texas at Austin": {
 "size": null,
-"checked": 1793128856
+"checked": 1795901937
 },
 "University of Virginia": {
 "size": null,
@@ -10002,6 +10034,10 @@
 "Unum": {
 "size": null,
 "checked": 1793302238
+},
+"Unum Group": {
+"size": "10,001+",
+"checked": 1795901937
 },
 "Upbound Group": {
 "size": "201-500",
@@ -10723,6 +10759,10 @@
 "size": "1-10",
 "checked": 1790488033
 },
+"ZOLL Medical": {
+"size": "1,001-5,000",
+"checked": 1795901937
+},
 "ZOLL Medical Corporation": {
 "size": null,
 "checked": 1793128856
@@ -10826,6 +10866,10 @@
 "iA": {
 "size": "501-1,000",
 "checked": 1795211105
+},
+"iA Financial Group": {
+"size": "5,001-10,000",
+"checked": 1795901937
 },
 "iCapital Network": {
 "size": "1,001-5,000",
