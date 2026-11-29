@@ -3637,7 +3637,7 @@
 },
 "Fideres": {
 "size": null,
-"checked": 1793387313
+"checked": 1795988370
 },
 "Field AI": {
 "size": "201-500",
@@ -3696,8 +3696,8 @@
 "checked": 1790968163
 },
 "First Bank & Trust": {
-"size": null,
-"checked": 1793387313
+"size": "201-500",
+"checked": 1795988370
 },
 "First Citizens BancShares": {
 "size": "10,001+",
@@ -3889,7 +3889,7 @@
 },
 "Fussball Club Cincinnati LLC (\u201cFC Cincinnati\u201d)": {
 "size": null,
-"checked": 1793387313
+"checked": 1795988370
 },
 "G-20 Group": {
 "size": "11-50",
@@ -4160,8 +4160,8 @@
 "checked": 1790532964
 },
 "Golden Analytics": {
-"size": null,
-"checked": 1793387313
+"size": "11-50",
+"checked": 1795988370
 },
 "Golden Pet Brands": {
 "size": null,
@@ -4441,7 +4441,7 @@
 },
 "Haven Studios": {
 "size": null,
-"checked": 1793387313
+"checked": 1795988370
 },
 "HealthCorps": {
 "size": "51-200",
@@ -5685,7 +5685,7 @@
 },
 "Loft Orbital": {
 "size": null,
-"checked": 1793387313
+"checked": 1795988370
 },
 "Logiqal": {
 "size": "11-50",
@@ -9192,8 +9192,8 @@
 "checked": 1794682855
 },
 "Synthesis": {
-"size": null,
-"checked": 1793387313
+"size": "51-200",
+"checked": 1795988370
 },
 "Syntiant": {
 "size": "201-500",
@@ -9314,6 +9314,10 @@
 "TSYS": {
 "size": "5,001-10,000",
 "checked": 1790795091
+},
+"TTM Technologies": {
+"size": "5,001-10,000",
+"checked": 1795988370
 },
 "TTP": {
 "size": "201-500",
@@ -10413,7 +10417,7 @@
 },
 "Waggoner Financial": {
 "size": null,
-"checked": 1793387313
+"checked": 1795988370
 },
 "Walgreens": {
 "size": "10,001+",
