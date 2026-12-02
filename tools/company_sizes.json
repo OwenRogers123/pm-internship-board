@@ -1587,6 +1587,10 @@
 "size": "11-50",
 "checked": 1790488033
 },
+"Breeze Airways": {
+"size": "1,001-5,000",
+"checked": 1796214168
+},
 "Brevan Howard": {
 "size": "11-50",
 "checked": 1790368289
@@ -1663,6 +1667,10 @@
 "size": "1-10",
 "checked": 1790488033
 },
+"Bruce Power": {
+"size": "1,001-5,000",
+"checked": 1796214168
+},
 "Brunswick": {
 "size": "501-1,000",
 "checked": 1790368289
@@ -1687,9 +1695,17 @@
 "size": "201-500",
 "checked": 1793302238
 },
+"Busey Bank": {
+"size": "501-1,000",
+"checked": 1796214168
+},
 "Businessolver": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"By Light Professional IT Services": {
+"size": "501-1,000",
+"checked": 1796214168
 },
 "ByteDance": {
 "size": "10,001+",
@@ -1842,6 +1858,10 @@
 "Calamos Investments": {
 "size": null,
 "checked": 1795292782
+},
+"Calico Labs": {
+"size": "201-500",
+"checked": 1796214168
 },
 "Callaway Golf": {
 "size": "1,001-5,000",
@@ -2627,6 +2647,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Curtiss-Wright": {
+"size": "1,001-5,000",
+"checked": 1796214168
+},
 "Curtiss-Wright Corporation": {
 "size": null,
 "checked": 1793128856
@@ -2795,6 +2819,10 @@
 "size": null,
 "checked": 1795647710
 },
+"Daycos": {
+"size": "11-50",
+"checked": 1796214168
+},
 "Dayton Freight Lines": {
 "size": null,
 "checked": 1793912394
@@ -2918,6 +2946,10 @@
 "Dimensional Fund Advisors": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"Direct Agents": {
+"size": "51-200",
+"checked": 1796214168
 },
 "Direct Supply": {
 "size": "1,001-5,000",
@@ -3258,6 +3290,10 @@
 "Energy Vault": {
 "size": "51-200",
 "checked": 1790488033
+},
+"Engelhart": {
+"size": "201-500",
+"checked": 1796214168
 },
 "Engenious Design": {
 "size": "51-200",
@@ -4234,6 +4270,10 @@
 "Grainger": {
 "size": null,
 "checked": 1790368289
+},
+"Grand Canyon Education": {
+"size": "1,001-5,000",
+"checked": 1796214168
 },
 "Grand Canyon University": {
 "size": null,
@@ -5451,6 +5491,10 @@
 "size": "1,001-5,000",
 "checked": 1790368289
 },
+"Klick": {
+"size": "1,001-5,000",
+"checked": 1796214168
+},
 "Klue": {
 "size": "51-200",
 "checked": 1790488033
@@ -5618,6 +5662,10 @@
 "Leonardo": {
 "size": "10,001+",
 "checked": 1792173405
+},
+"Lettuce Entertain You": {
+"size": "1,001-5,000",
+"checked": 1796214168
 },
 "Levi Strauss & Co.": {
 "size": null,
@@ -6346,6 +6394,10 @@
 "Molina Healthcare": {
 "size": "10,001+",
 "checked": 1793471148
+},
+"Moloco": {
+"size": "501-1,000",
+"checked": 1796214168
 },
 "Mom's Meals": {
 "size": "1,001-5,000",
@@ -7143,6 +7195,10 @@
 "size": "10,001+",
 "checked": 1790532964
 },
+"PPL": {
+"size": "5,001-10,000",
+"checked": 1796214168
+},
 "PQShield": {
 "size": "51-200",
 "checked": 1795819046
@@ -7399,6 +7455,10 @@
 "size": "201-500",
 "checked": 1790488033
 },
+"PhysicsX": {
+"size": "201-500",
+"checked": 1796214168
+},
 "Picton Mahoney Asset Management": {
 "size": "51-200",
 "checked": 1792607595
@@ -7487,6 +7547,10 @@
 "size": "501-1,000",
 "checked": 1794518676
 },
+"Podium": {
+"size": "1,001-5,000",
+"checked": 1796214168
+},
 "Point C": {
 "size": "51-200",
 "checked": 1791402735
@@ -7506,6 +7570,10 @@
 "Porsche": {
 "size": "10,001+",
 "checked": 1792520784
+},
+"Portland State University Foundation": {
+"size": null,
+"checked": 1796214168
 },
 "Post Holdings": {
 "size": "501-1,000",
@@ -7958,6 +8026,10 @@
 "Renesas Electronics": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"Renishaw": {
+"size": "1,001-5,000",
+"checked": 1796214168
 },
 "Replit": {
 "size": "501-1,000",
@@ -8631,6 +8703,10 @@
 "size": "201-500",
 "checked": 1790488033
 },
+"Shamrock Foods Company": {
+"size": "1,001-5,000",
+"checked": 1796214168
+},
 "SharkNinja": {
 "size": "1,001-5,000",
 "checked": 1790488033
@@ -8894,6 +8970,10 @@
 "Somerce": {
 "size": null,
 "checked": 1790488033
+},
+"Somnigroup": {
+"size": "11-50",
+"checked": 1796214168
 },
 "Sompo International Holdings": {
 "size": "1,001-5,000",
@@ -9175,6 +9255,10 @@
 "size": "51-200",
 "checked": 1792862415
 },
+"Substrate Bio": {
+"size": null,
+"checked": 1796214168
+},
 "Subtotal": {
 "size": "1-10",
 "checked": 1793302238
@@ -9186,6 +9270,10 @@
 "Suncor": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"Sundt": {
+"size": "1,001-5,000",
+"checked": 1796214168
 },
 "Suntory Global Spirits": {
 "size": null,
@@ -9372,8 +9460,8 @@
 "checked": 1790368289
 },
 "TRG": {
-"size": null,
-"checked": 1793559085
+"size": "501-1,000",
+"checked": 1796214168
 },
 "TRIMEDX": {
 "size": "1,001-5,000",
@@ -9470,6 +9558,10 @@
 "TensorWave": {
 "size": "51-200",
 "checked": 1790368289
+},
+"Tensordyne": {
+"size": "51-200",
+"checked": 1796214168
 },
 "Tenstorrent": {
 "size": "1,001-5,000",
@@ -9731,6 +9823,10 @@
 "size": "201-500",
 "checked": 1790368289
 },
+"Tokio Marine North America Services": {
+"size": null,
+"checked": 1796214168
+},
 "Tokyo Electron": {
 "size": "11-50",
 "checked": 1790368289
@@ -9770,6 +9866,10 @@
 "Trace3": {
 "size": "1,001-5,000",
 "checked": 1792693673
+},
+"Trade Republic": {
+"size": "1,001-5,000",
+"checked": 1796214168
 },
 "Tradeweb": {
 "size": "1,001-5,000",
@@ -10022,6 +10122,10 @@
 "United Airlines": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"United Educators": {
+"size": "201-500",
+"checked": 1796214168
 },
 "United Launch Alliance": {
 "size": "1,001-5,000",
@@ -10543,6 +10647,10 @@
 "size": null,
 "checked": 1790488033
 },
+"Waste Management": {
+"size": "10,001+",
+"checked": 1796214168
+},
 "Waters": {
 "size": "10,001+",
 "checked": 1796099789
@@ -10562,6 +10670,10 @@
 "Waymo": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"Wayve": {
+"size": "1,001-5,000",
+"checked": 1796214168
 },
 "We Are Social": {
 "size": "1,001-5,000",
@@ -10786,6 +10898,10 @@
 "WorldStrides": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"Woven": {
+"size": null,
+"checked": 1796214168
 },
 "Wurl": {
 "size": "51-200",
