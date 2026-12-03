@@ -827,6 +827,10 @@
 "size": null,
 "checked": 1795733700
 },
+"Arkansas Blue Cross": {
+"size": "1,001-5,000",
+"checked": 1796315206
+},
 "Arkansas Children's": {
 "size": null,
 "checked": 1793825105
@@ -1000,8 +1004,8 @@
 "checked": 1793128856
 },
 "Austin Community College District": {
-"size": null,
-"checked": 1793659350
+"size": "5,001-10,000",
+"checked": 1796315206
 },
 "Auto-Owners Insurance": {
 "size": "1,001-5,000",
@@ -1991,6 +1995,10 @@
 "size": "201-500",
 "checked": 1790488033
 },
+"Cartesian Systems": {
+"size": "11-50",
+"checked": 1796315206
+},
 "Castelion": {
 "size": "201-500",
 "checked": 1793302238
@@ -2022,6 +2030,10 @@
 "Cboe": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"Cell Signaling Technology": {
+"size": "1,001-5,000",
+"checked": 1796315206
 },
 "Celonis": {
 "size": "1,001-5,000",
@@ -2125,11 +2137,15 @@
 },
 "Charles River Associates (CRA)": {
 "size": null,
-"checked": 1793659350
+"checked": 1796315206
 },
 "Charles Schwab": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"Charlotte Tilbury": {
+"size": "1,001-5,000",
+"checked": 1796315206
 },
 "Charta Health": {
 "size": "11-50",
@@ -2903,6 +2919,10 @@
 "size": "5,001-10,000",
 "checked": 1790368289
 },
+"Dewberry": {
+"size": "1,001-5,000",
+"checked": 1796315206
+},
 "Dexcom": {
 "size": null,
 "checked": 1794603049
@@ -2922,6 +2942,10 @@
 "Dialogue": {
 "size": "501-1,000",
 "checked": 1795647710
+},
+"Diamond Foundry": {
+"size": "201-500",
+"checked": 1796315206
 },
 "Diamondback Energy": {
 "size": "501-1,000",
@@ -3812,8 +3836,8 @@
 "checked": 1790488033
 },
 "Flagship Pioneering": {
-"size": null,
-"checked": 1793659350
+"size": "501-1,000",
+"checked": 1796315206
 },
 "Flex": {
 "size": "10,001+",
@@ -4002,6 +4026,10 @@
 "GFL": {
 "size": "201-500",
 "checked": 1796099789
+},
+"GHD": {
+"size": "10,001+",
+"checked": 1796315206
 },
 "GITAI": {
 "size": "51-200",
@@ -4539,6 +4567,10 @@
 "size": "5,001-10,000",
 "checked": 1790488033
 },
+"Helcim": {
+"size": "51-200",
+"checked": 1796315206
+},
 "Helen of Troy": {
 "size": "1,001-5,000",
 "checked": 1791402735
@@ -4593,7 +4625,7 @@
 },
 "Hewlett Packard (HP)": {
 "size": null,
-"checked": 1793302238
+"checked": 1796315206
 },
 "Hewlett Packard Enterprise": {
 "size": "10,001+",
@@ -4798,6 +4830,10 @@
 "Hyster-Yale Materials Handling": {
 "size": "1,001-5,000",
 "checked": 1793387313
+},
+"Hyundai Motor Company": {
+"size": "10,001+",
+"checked": 1796315206
 },
 "H\u00f6gan\u00e4s": {
 "size": null,
@@ -5611,6 +5647,10 @@
 "size": "5,001-10,000",
 "checked": 1790368289
 },
+"Langan Engineering & Environmental Services": {
+"size": "1,001-5,000",
+"checked": 1796315206
+},
 "Larian Studios": {
 "size": "501-1,000",
 "checked": 1791573913
@@ -5856,8 +5896,8 @@
 "checked": 1793996506
 },
 "M&T Bank": {
-"size": null,
-"checked": 1793128856
+"size": "10,001+",
+"checked": 1796315206
 },
 "M3": {
 "size": "501-1,000",
@@ -5989,7 +6029,7 @@
 },
 "Maricopa Association of Governments": {
 "size": null,
-"checked": 1793128856
+"checked": 1796315206
 },
 "Maricopa County": {
 "size": "1,001-5,000",
@@ -6483,6 +6523,10 @@
 "size": "1,001-5,000",
 "checked": 1790488253
 },
+"Mubit": {
+"size": "1-10",
+"checked": 1796315206
+},
 "MultiCare Health System": {
 "size": "5,001-10,000",
 "checked": 1791656720
@@ -6709,7 +6753,7 @@
 },
 "New York Mets": {
 "size": null,
-"checked": 1793659350
+"checked": 1796315206
 },
 "New York Post Holdings": {
 "size": "1,001-5,000",
@@ -7783,6 +7827,10 @@
 "size": "51-200",
 "checked": 1790488033
 },
+"Qualitest": {
+"size": "1,001-5,000",
+"checked": 1796315206
+},
 "Quantbot Technologies": {
 "size": "51-200",
 "checked": 1790368289
@@ -7925,7 +7973,7 @@
 },
 "Re:Build Manufacturing": {
 "size": null,
-"checked": 1793659350
+"checked": 1796315206
 },
 "Reach Labs": {
 "size": "11-50",
@@ -8374,6 +8422,10 @@
 "SOCOTEC Global": {
 "size": "5,001-10,000",
 "checked": 1790488033
+},
+"SOCOTEC UK & Ireland": {
+"size": "501-1,000",
+"checked": 1796315206
 },
 "SOMFY Group": {
 "size": "5,001-10,000",
@@ -9323,6 +9375,10 @@
 "size": "11-50",
 "checked": 1793215632
 },
+"Sygaldry Technologies": {
+"size": "11-50",
+"checked": 1796315206
+},
 "Symbotic": {
 "size": "1,001-5,000",
 "checked": 1790368289
@@ -9594,6 +9650,10 @@
 "Texas A&M University System": {
 "size": null,
 "checked": 1794603049
+},
+"Texas Capital Bank": {
+"size": "1,001-5,000",
+"checked": 1796315206
 },
 "Texas Instruments": {
 "size": "10,001+",
@@ -10010,6 +10070,10 @@
 "Turner & Townsend": {
 "size": null,
 "checked": 1795484162
+},
+"Twin Labs": {
+"size": "11-50",
+"checked": 1796315206
 },
 "Twist Bioscience": {
 "size": null,
@@ -10846,6 +10910,10 @@
 "Wise": {
 "size": "10,001+",
 "checked": 1791235661
+},
+"Withum": {
+"size": "1,001-5,000",
+"checked": 1796315206
 },
 "Wolf & Company": {
 "size": "201-500",
