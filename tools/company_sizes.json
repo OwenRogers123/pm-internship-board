@@ -863,6 +863,10 @@
 "size": "1,001-5,000",
 "checked": 1790488033
 },
+"Artera": {
+"size": "201-500",
+"checked": 1796421325
+},
 "Arthur J. Gallagher & Co.": {
 "size": "10,001+",
 "checked": 1790368289
@@ -1427,6 +1431,10 @@
 "size": null,
 "checked": 1795647710
 },
+"Blue Cross Blue Shield of Massachusetts": {
+"size": "1,001-5,000",
+"checked": 1796421325
+},
 "Blue Cross Blue Shield of Michigan": {
 "size": "10,001+",
 "checked": 1791314733
@@ -1770,6 +1778,10 @@
 "CHEP": {
 "size": "5,001-10,000",
 "checked": 1793215632
+},
+"CHIRP Robotics": {
+"size": null,
+"checked": 1796421325
 },
 "CHS": {
 "size": "5,001-10,000",
@@ -2179,6 +2191,10 @@
 "size": "501-1,000",
 "checked": 1790368289
 },
+"Chick-fil-A": {
+"size": "10,001+",
+"checked": 1796421325
+},
 "Chipotle Mexican Grill": {
 "size": null,
 "checked": 1791314733
@@ -2574,6 +2590,10 @@
 "Costco": {
 "size": "10,001+",
 "checked": 1793737744
+},
+"Costello Medical": {
+"size": "501-1,000",
+"checked": 1796421325
 },
 "Courier Health": {
 "size": "51-200",
@@ -4759,6 +4779,10 @@
 "size": "10,001+",
 "checked": 1794603049
 },
+"Hubs.is": {
+"size": "11-50",
+"checked": 1796421325
+},
 "Hudl": {
 "size": "1,001-5,000",
 "checked": 1790368289
@@ -6896,8 +6920,8 @@
 "checked": 1794518676
 },
 "Northeastern University": {
-"size": null,
-"checked": 1790488253
+"size": "5,001-10,000",
+"checked": 1796421325
 },
 "Northern Trust": {
 "size": "10,001+",
@@ -7271,6 +7295,10 @@
 "size": "11-50",
 "checked": 1790368289
 },
+"Pacific Defense": {
+"size": "51-200",
+"checked": 1796421325
+},
 "Pacific Fusion": {
 "size": "201-500",
 "checked": 1790368289
@@ -7594,6 +7622,10 @@
 "Podium": {
 "size": "1,001-5,000",
 "checked": 1796214168
+},
+"Podium Automation": {
+"size": "11-50",
+"checked": 1796421325
 },
 "Point C": {
 "size": "51-200",
@@ -8146,6 +8178,10 @@
 "Revvity": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"Reyes Coca-Cola": {
+"size": "10,001+",
+"checked": 1796421325
 },
 "Rho": {
 "size": "201-500",
@@ -9035,6 +9071,10 @@
 "size": "501-1,000",
 "checked": 1790488033
 },
+"Sonatype": {
+"size": "501-1,000",
+"checked": 1796421325
+},
 "Sonepar USA Inc": {
 "size": null,
 "checked": 1793559085
@@ -9163,9 +9203,13 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Spotify": {
+"size": "5,001-10,000",
+"checked": 1796421325
+},
 "Spring Venture Group": {
-"size": null,
-"checked": 1793737744
+"size": "1,001-5,000",
+"checked": 1796421325
 },
 "Springs Window Fashions": {
 "size": "1,001-5,000",
@@ -9210,6 +9254,10 @@
 "Star Catcher": {
 "size": "51-200",
 "checked": 1793302238
+},
+"Starfish Space": {
+"size": "51-200",
+"checked": 1796421325
 },
 "Starkey": {
 "size": "1,001-5,000",
@@ -9436,8 +9484,8 @@
 "checked": 1790368289
 },
 "T.D. Williamson": {
-"size": null,
-"checked": 1793737744
+"size": "1,001-5,000",
+"checked": 1796421325
 },
 "TASI Measurement": {
 "size": "51-200",
@@ -9670,6 +9718,10 @@
 "Teya": {
 "size": "1,001-5,000",
 "checked": 1792002588
+},
+"Teza Technologies": {
+"size": "51-200",
+"checked": 1796421325
 },
 "Thales": {
 "size": "10,001+",
@@ -10216,8 +10268,8 @@
 "checked": 1790368289
 },
 "University Corporation for Atmospheric Research": {
-"size": null,
-"checked": 1793737744
+"size": "1,001-5,000",
+"checked": 1796421325
 },
 "University System of New Hampshire": {
 "size": "5,001-10,000",
@@ -11202,6 +11254,10 @@
 "qode.world": {
 "size": "51-200",
 "checked": 1790488033
+},
+"stow Group": {
+"size": "501-1,000",
+"checked": 1796421325
 },
 "thyssenkrupp": {
 "size": "10,001+",
