@@ -523,6 +523,10 @@
 "size": "501-1,000",
 "checked": 1790368289
 },
+"Ambiq": {
+"size": "201-500",
+"checked": 1796507417
+},
 "Ambrook": {
 "size": "51-200",
 "checked": 1790488033
@@ -588,8 +592,8 @@
 "checked": 1790368289
 },
 "Ames Construction": {
-"size": null,
-"checked": 1793128856
+"size": "1,001-5,000",
+"checked": 1796507417
 },
 "Amgen": {
 "size": "10,001+",
@@ -1414,6 +1418,10 @@
 "Bloom Energy": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"Bloom Nutrition": {
+"size": "201-500",
+"checked": 1796507417
 },
 "Bloomberg Industry Group": {
 "size": "1,001-5,000",
@@ -2291,6 +2299,10 @@
 "size": "1,001-5,000",
 "checked": 1792520784
 },
+"City of New Braunfels": {
+"size": null,
+"checked": 1796507417
+},
 "City of Vancouver": {
 "size": "1,001-5,000",
 "checked": 1790488253
@@ -2375,6 +2387,10 @@
 "size": "1,001-5,000",
 "checked": 1796099789
 },
+"Code Metal": {
+"size": "51-200",
+"checked": 1796507417
+},
 "CodeRabbit": {
 "size": "201-500",
 "checked": 1795733700
@@ -2394,6 +2410,10 @@
 "Cohere": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"Coherent": {
+"size": "5,001-10,000",
+"checked": 1796507417
 },
 "Cohesity": {
 "size": "5,001-10,000",
@@ -2418,6 +2438,10 @@
 "Collinear AI": {
 "size": "1-10",
 "checked": 1790488033
+},
+"Colorado State University": {
+"size": "10,001+",
+"checked": 1796507417
 },
 "Comfort Systems USA": {
 "size": "1,001-5,000",
@@ -2735,6 +2759,10 @@
 "size": "51-200",
 "checked": 1791050014
 },
+"DLH": {
+"size": "1,001-5,000",
+"checked": 1796507417
+},
 "DLR Group": {
 "size": "1-10",
 "checked": 1794953396
@@ -2860,8 +2888,8 @@
 "checked": 1796214168
 },
 "Dayton Freight Lines": {
-"size": null,
-"checked": 1793912394
+"size": "5,001-10,000",
+"checked": 1796507417
 },
 "Decagon": {
 "size": "501-1,000",
@@ -3184,8 +3212,8 @@
 "checked": 1794518676
 },
 "East Penn Manufacturing": {
-"size": null,
-"checked": 1793912394
+"size": "10,001+",
+"checked": 1796507417
 },
 "Eaton": {
 "size": null,
@@ -3815,6 +3843,10 @@
 "size": "1,001-5,000",
 "checked": 1790627436
 },
+"First Financial Bank": {
+"size": "1,001-5,000",
+"checked": 1796507417
+},
 "First Merchants Bank": {
 "size": "1,001-5,000",
 "checked": 1795292782
@@ -4275,6 +4307,10 @@
 "size": "1,001-5,000",
 "checked": 1792607595
 },
+"GoLinks": {
+"size": "11-50",
+"checked": 1796507417
+},
 "GoTo Group": {
 "size": "1,001-5,000",
 "checked": 1790532964
@@ -4357,7 +4393,7 @@
 },
 "GreatAmerica Financial Services": {
 "size": null,
-"checked": 1793128856
+"checked": 1796507417
 },
 "Greenheck Group": {
 "size": "5,001-10,000",
@@ -5471,6 +5507,10 @@
 "size": "51-200",
 "checked": 1790488033
 },
+"Kawartha Dairy": {
+"size": null,
+"checked": 1796507417
+},
 "Keenfinity": {
 "size": "1,001-5,000",
 "checked": 1790488033
@@ -6191,6 +6231,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"McKinstry": {
+"size": "1,001-5,000",
+"checked": 1796507417
+},
 "McLane": {
 "size": null,
 "checked": 1793044280
@@ -6385,7 +6429,7 @@
 },
 "Milwaukee Brewers": {
 "size": null,
-"checked": 1793912394
+"checked": 1796507417
 },
 "Mind Robotics": {
 "size": "51-200",
@@ -6915,6 +6959,10 @@
 "size": "201-500",
 "checked": 1793044280
 },
+"North Carolina's Electric Cooperatives": {
+"size": null,
+"checked": 1796507417
+},
 "Northeastern Illinois University": {
 "size": null,
 "checked": 1794518676
@@ -7002,6 +7050,10 @@
 "OCC": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"OCLC": {
+"size": "1,001-5,000",
+"checked": 1796507417
 },
 "ODL": {
 "size": "501-1,000",
@@ -7675,6 +7727,10 @@
 "size": "501-1,000",
 "checked": 1790488033
 },
+"Preference Model": {
+"size": "11-50",
+"checked": 1796507417
+},
 "Premier": {
 "size": "5,001-10,000",
 "checked": 1790488033
@@ -8134,6 +8190,10 @@
 "Republic Services": {
 "size": "10,001+",
 "checked": 1790488253
+},
+"Rescale": {
+"size": "201-500",
+"checked": 1796507417
 },
 "Research Innovations": {
 "size": "201-500",
@@ -8947,6 +9007,10 @@
 "size": "1,001-5,000",
 "checked": 1790532964
 },
+"Skanska": {
+"size": "10,001+",
+"checked": 1796507417
+},
 "Skechers": {
 "size": "10,001+",
 "checked": 1790488371
@@ -9599,6 +9663,10 @@
 "size": "1-10",
 "checked": 1790627436
 },
+"Tactile Medical": {
+"size": "1,001-5,000",
+"checked": 1796507417
+},
 "Talos": {
 "size": "201-500",
 "checked": 1790368289
@@ -9674,6 +9742,10 @@
 "Terex": {
 "size": "5,001-10,000",
 "checked": 1790532964
+},
+"TerraPower": {
+"size": "1,001-5,000",
+"checked": 1796507417
 },
 "Terranova": {
 "size": "11-50",
@@ -9777,7 +9849,7 @@
 },
 "The Focusrite Group": {
 "size": null,
-"checked": 1793912394
+"checked": 1796507417
 },
 "The Friedkin Group": {
 "size": "201-500",
@@ -10183,6 +10255,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"US Foods": {
+"size": "10,001+",
+"checked": 1796507417
+},
 "USAA": {
 "size": "10,001+",
 "checked": 1790368289
@@ -10490,6 +10566,10 @@
 "Veolia": {
 "size": "10,001+",
 "checked": 1790488033
+},
+"Veradigm": {
+"size": "1,001-5,000",
+"checked": 1796507417
 },
 "Veralto": {
 "size": null,
@@ -10909,7 +10989,7 @@
 },
 "William & Mary": {
 "size": null,
-"checked": 1790488033
+"checked": 1796507417
 },
 "William Blair": {
 "size": "1,001-5,000",
@@ -11058,6 +11138,10 @@
 "Xcimer Energy": {
 "size": "51-200",
 "checked": 1790368289
+},
+"Xometry": {
+"size": "1,001-5,000",
+"checked": 1796507417
 },
 "Xona Space Systems": {
 "size": "51-200",
