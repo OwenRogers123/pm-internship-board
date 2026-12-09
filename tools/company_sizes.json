@@ -195,6 +195,10 @@
 "size": "201-500",
 "checked": 1792173405
 },
+"Absci": {
+"size": "51-200",
+"checked": 1796776744
+},
 "Abundant": {
 "size": "11-50",
 "checked": 1790368289
@@ -1027,6 +1031,10 @@
 "size": "1,001-5,000",
 "checked": 1790368289
 },
+"AutoNation": {
+"size": "10,001+",
+"checked": 1796776744
+},
 "AutoZone": {
 "size": "10,001+",
 "checked": 1790368289
@@ -1175,6 +1183,10 @@
 "size": "10,001+",
 "checked": 1792087921
 },
+"BakerHicks": {
+"size": "1,001-5,000",
+"checked": 1796776744
+},
 "Baldwin Group": {
 "size": "1,001-5,000",
 "checked": 1790488253
@@ -1194,6 +1206,10 @@
 "Bank of Montreal": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"Banner Engineering": {
+"size": "501-1,000",
+"checked": 1796776744
 },
 "Banner Health": {
 "size": "10,001+",
@@ -1475,6 +1491,10 @@
 "size": "501-1,000",
 "checked": 1793215632
 },
+"Blue Cross of Idaho": {
+"size": "1,001-5,000",
+"checked": 1796776744
+},
 "Blue Origin": {
 "size": "10,001+",
 "checked": 1790368289
@@ -1670,6 +1690,10 @@
 "Broadridge": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"Broadview Federal Credit Union": {
+"size": null,
+"checked": 1796776744
 },
 "Brookfield": {
 "size": "1,001-5,000",
@@ -2381,7 +2405,7 @@
 },
 "Cl\u0113nera": {
 "size": null,
-"checked": 1793996506
+"checked": 1796776744
 },
 "CoBank": {
 "size": "1,001-5,000",
@@ -2972,8 +2996,8 @@
 "checked": 1790627436
 },
 "Desjardins Group": {
-"size": null,
-"checked": 1794163555
+"size": "10,001+",
+"checked": 1796776744
 },
 "Deutsche Bank": {
 "size": "10,001+",
@@ -4099,6 +4123,10 @@
 "size": "1,001-5,000",
 "checked": 1795038422
 },
+"GEICO": {
+"size": "10,001+",
+"checked": 1796776744
+},
 "GFL": {
 "size": "201-500",
 "checked": 1796099789
@@ -4274,6 +4302,10 @@
 "GeoComply": {
 "size": "201-500",
 "checked": 1793659350
+},
+"Geoprobe Systems": {
+"size": null,
+"checked": 1796776744
 },
 "Georgian Partners Growth": {
 "size": null,
@@ -5531,6 +5563,10 @@
 "size": null,
 "checked": 1790368289
 },
+"Kaiser Permanente": {
+"size": "10,001+",
+"checked": 1796776744
+},
 "Kantar": {
 "size": "10,001+",
 "checked": 1792520784
@@ -5570,6 +5606,10 @@
 "Kentro": {
 "size": "501-1,000",
 "checked": 1792693673
+},
+"Kentucky Farm Bureau": {
+"size": "1,001-5,000",
+"checked": 1796776744
 },
 "Kepler Communications": {
 "size": "201-500",
@@ -6363,6 +6403,10 @@
 "size": "1,001-5,000",
 "checked": 1790368289
 },
+"Mercury": {
+"size": "1,001-5,000",
+"checked": 1796776744
+},
 "Meridian Credit Union": {
 "size": "1,001-5,000",
 "checked": 1795292782
@@ -6529,7 +6573,7 @@
 },
 "Modernizing Medicine": {
 "size": null,
-"checked": 1794163555
+"checked": 1796776744
 },
 "Moffitt Cancer Center": {
 "size": "5,001-10,000",
@@ -6822,6 +6866,10 @@
 "Neros Technologies": {
 "size": "51-200",
 "checked": 1795379952
+},
+"Nestle": {
+"size": "10,001+",
+"checked": 1796776744
 },
 "NetApp": {
 "size": "51-200",
@@ -7695,6 +7743,10 @@
 "size": "1,001-5,000",
 "checked": 1795562829
 },
+"Planet": {
+"size": "1,001-5,000",
+"checked": 1796776744
+},
 "Plante Moran": {
 "size": null,
 "checked": 1790488253
@@ -7849,7 +7901,7 @@
 },
 "Proforest": {
 "size": null,
-"checked": 1794163555
+"checked": 1796776744
 },
 "Prologis": {
 "size": "1,001-5,000",
@@ -8265,7 +8317,7 @@
 },
 "Resolve Tech Solutions": {
 "size": null,
-"checked": 1793471148
+"checked": 1796776744
 },
 "Resource Innovations": {
 "size": "1,001-5,000",
@@ -9018,6 +9070,10 @@
 "Sikich": {
 "size": "1,001-5,000",
 "checked": 1791235661
+},
+"Sila Nanotechnologies": {
+"size": null,
+"checked": 1796776744
 },
 "Silgan": {
 "size": null,
@@ -9874,6 +9930,10 @@
 "The Allen Institute for AI": {
 "size": null,
 "checked": 1795038422
+},
+"The American Housing Corporation": {
+"size": "11-50",
+"checked": 1796776744
 },
 "The Andersons": {
 "size": "1,001-5,000",
@@ -10751,9 +10811,17 @@
 "size": "1-10",
 "checked": 1793044280
 },
+"Viking Forest Products": {
+"size": null,
+"checked": 1796776744
+},
 "Viking Global": {
 "size": "51-200",
 "checked": 1790368289
+},
+"Virginia Green": {
+"size": "51-200",
+"checked": 1796776744
 },
 "Viridien": {
 "size": "1,001-5,000",
@@ -11078,6 +11146,10 @@
 "Williams": {
 "size": "5,001-10,000",
 "checked": 1790368289
+},
+"Williams International": {
+"size": "1,001-5,000",
+"checked": 1796776744
 },
 "Williams Racing": {
 "size": "501-1,000",
