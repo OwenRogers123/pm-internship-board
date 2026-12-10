@@ -239,6 +239,10 @@
 "size": "501-1,000",
 "checked": 1790368289
 },
+"Acquired Data Solutions": {
+"size": "11-50",
+"checked": 1796878757
+},
 "Acrisure": {
 "size": "1,001-5,000",
 "checked": 1793215632
@@ -1267,6 +1271,10 @@
 "size": "10,001+",
 "checked": 1793215632
 },
+"Bayesian Health": {
+"size": "11-50",
+"checked": 1796878757
+},
 "Baystate Health": {
 "size": "5,001-10,000",
 "checked": 1790488033
@@ -1759,6 +1767,10 @@
 "size": "1,001-5,000",
 "checked": 1790488033
 },
+"Butternut Box": {
+"size": "501-1,000",
+"checked": 1796878757
+},
 "By Light Professional IT Services": {
 "size": "501-1,000",
 "checked": 1796214168
@@ -2151,6 +2163,10 @@
 "size": "10,001+",
 "checked": 1792256301
 },
+"Cerebras": {
+"size": null,
+"checked": 1796878757
+},
 "Cerence": {
 "size": "1,001-5,000",
 "checked": 1790488371
@@ -2339,6 +2355,10 @@
 "size": null,
 "checked": 1796507417
 },
+"City of Philadelphia": {
+"size": "10,001+",
+"checked": 1796878757
+},
 "City of Vancouver": {
 "size": "1,001-5,000",
 "checked": 1790488253
@@ -2441,7 +2461,7 @@
 },
 "Cohen & Steers": {
 "size": null,
-"checked": 1793128856
+"checked": 1796878757
 },
 "Cohere": {
 "size": "1,001-5,000",
@@ -2794,6 +2814,10 @@
 "DEPT": {
 "size": "1-10",
 "checked": 1795733700
+},
+"DFX5": {
+"size": "11-50",
+"checked": 1796878757
 },
 "DIRECTV": {
 "size": "10,001+",
@@ -3362,6 +3386,10 @@
 "Emergent Labs": {
 "size": "1-10",
 "checked": 1790488033
+},
+"Emerson Collective": {
+"size": "51-200",
+"checked": 1796878757
 },
 "Emerson Electric": {
 "size": "10,001+",
@@ -4015,6 +4043,10 @@
 "size": "201-500",
 "checked": 1790488033
 },
+"Forward Networks": {
+"size": "201-500",
+"checked": 1796878757
+},
 "Four Hands": {
 "size": "201-500",
 "checked": 1792520784
@@ -4374,6 +4406,10 @@
 "GoTo Group": {
 "size": "1,001-5,000",
 "checked": 1790532964
+},
+"Goaly": {
+"size": "1-10",
+"checked": 1796878757
 },
 "Golden Analytics": {
 "size": "11-50",
@@ -4946,6 +4982,10 @@
 "HyperLight": {
 "size": "51-200",
 "checked": 1790709393
+},
+"Hypercubic": {
+"size": "1-10",
+"checked": 1796878757
 },
 "Hyphenate": {
 "size": "11-50",
@@ -6003,6 +6043,10 @@
 "size": null,
 "checked": 1793128856
 },
+"Lowes Foods Grocery Stores": {
+"size": "1,001-5,000",
+"checked": 1796878757
+},
 "Lucid": {
 "size": "1,001-5,000",
 "checked": 1795125856
@@ -6042,6 +6086,10 @@
 "M&T Bank": {
 "size": "10,001+",
 "checked": 1796315206
+},
+"M.C. Dean": {
+"size": "1,001-5,000",
+"checked": 1796878757
 },
 "M3": {
 "size": "501-1,000",
@@ -6695,6 +6743,10 @@
 "size": "51-200",
 "checked": 1792862415
 },
+"Multiverse Computing": {
+"size": "201-500",
+"checked": 1796878757
+},
 "Munters": {
 "size": "1,001-5,000",
 "checked": 1790795091
@@ -6821,7 +6873,7 @@
 },
 "Nationwide Children's Hospital": {
 "size": null,
-"checked": 1793215632
+"checked": 1796878757
 },
 "Navy Federal": {
 "size": "10,001+",
@@ -8211,6 +8263,10 @@
 "size": "1,001-5,000",
 "checked": 1793996506
 },
+"Redapt": {
+"size": "51-200",
+"checked": 1796878757
+},
 "Redgate": {
 "size": "501-1,000",
 "checked": 1792520784
@@ -9051,6 +9107,10 @@
 "size": "1,001-5,000",
 "checked": 1791402735
 },
+"Sigma Defense": {
+"size": "51-200",
+"checked": 1796878757
+},
 "Signet Jewelers": {
 "size": "5,001-10,000",
 "checked": 1793387313
@@ -9415,6 +9475,10 @@
 "size": "501-1,000",
 "checked": 1790368289
 },
+"Standard Aero": {
+"size": "1,001-5,000",
+"checked": 1796878757
+},
 "Standard Insurance": {
 "size": "1,001-5,000",
 "checked": 1790488033
@@ -9494,6 +9558,10 @@
 "Steven's Capital Management": {
 "size": null,
 "checked": 1795647710
+},
+"Stifel": {
+"size": "5,001-10,000",
+"checked": 1796878757
 },
 "Stoke Space": {
 "size": "201-500",
@@ -10551,6 +10619,10 @@
 "size": null,
 "checked": 1790488253
 },
+"UntilLabs": {
+"size": "51-200",
+"checked": 1796878757
+},
 "Unum": {
 "size": null,
 "checked": 1793302238
@@ -11325,7 +11397,7 @@
 },
 "ZOLL Medical Corporation": {
 "size": null,
-"checked": 1793128856
+"checked": 1796878757
 },
 "ZS": {
 "size": "10,001+",
@@ -11470,6 +11542,10 @@
 "lowRISC CIC": {
 "size": "11-50",
 "checked": 1793128856
+},
+"nLIGHT": {
+"size": "501-1,000",
+"checked": 1796878757
 },
 "nVent": {
 "size": "1,001-5,000",
