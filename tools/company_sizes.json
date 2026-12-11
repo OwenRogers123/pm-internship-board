@@ -887,6 +887,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Asana": {
+"size": "1,001-5,000",
+"checked": 1796972626
+},
 "Ascend Performance Materials ": {
 "size": "1,001-5,000",
 "checked": 1790532964
@@ -1008,8 +1012,8 @@
 "checked": 1790968163
 },
 "Auburn University": {
-"size": null,
-"checked": 1794343573
+"size": "10,001+",
+"checked": 1796972626
 },
 "Auctane": {
 "size": "1,001-5,000",
@@ -1255,6 +1259,10 @@
 "size": "201-500",
 "checked": 1790488033
 },
+"Basecamp Research": {
+"size": "51-200",
+"checked": 1796972626
+},
 "Basis Research Institute": {
 "size": "11-50",
 "checked": 1795038422
@@ -1378,6 +1386,10 @@
 "Bio-Techne": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"BioMarin": {
+"size": "1,001-5,000",
+"checked": 1796972626
 },
 "Biodesix": {
 "size": "201-500",
@@ -2386,6 +2398,10 @@
 "Clean Harbors": {
 "size": "10,001+",
 "checked": 1793302238
+},
+"ClearEdge": {
+"size": "51-200",
+"checked": 1796972626
 },
 "Clera": {
 "size": "11-50",
@@ -5081,7 +5097,7 @@
 },
 "ISS | Institutional Shareholder Services": {
 "size": null,
-"checked": 1792087921
+"checked": 1796972626
 },
 "ITT": {
 "size": "5,001-10,000",
@@ -6423,6 +6439,10 @@
 "size": "10,001+",
 "checked": 1790709393
 },
+"Menasha": {
+"size": "1,001-5,000",
+"checked": 1796972626
+},
 "Menasha Corporation": {
 "size": "1,001-5,000",
 "checked": 1790368289
@@ -7631,6 +7651,10 @@
 "size": "11-50",
 "checked": 1790488033
 },
+"Pelico": {
+"size": "201-500",
+"checked": 1796972626
+},
 "Pella": {
 "size": "1,001-5,000",
 "checked": 1790368289
@@ -7799,6 +7823,10 @@
 "size": "1,001-5,000",
 "checked": 1796776744
 },
+"Planet Labs": {
+"size": "1,001-5,000",
+"checked": 1796972626
+},
 "Plante Moran": {
 "size": null,
 "checked": 1790488253
@@ -7854,6 +7882,10 @@
 "Porsche": {
 "size": "10,001+",
 "checked": 1792520784
+},
+"Port Authority NY NJ": {
+"size": "5,001-10,000",
+"checked": 1796972626
 },
 "Portland State University Foundation": {
 "size": null,
@@ -8426,6 +8458,10 @@
 "Richemont": {
 "size": "10,001+",
 "checked": 1790488033
+},
+"Richmond National": {
+"size": "201-500",
+"checked": 1796972626
 },
 "Ridgeline": {
 "size": "201-500",
@@ -9438,6 +9474,10 @@
 "Spectrum Control": {
 "size": "501-1,000",
 "checked": 1793996506
+},
+"Sphere Entertainment Co.": {
+"size": "501-1,000",
+"checked": 1796972626
 },
 "Spirit AeroSystems": {
 "size": "10,001+",
@@ -11246,6 +11286,10 @@
 "Wing Assistant": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"Winklevoss Capital": {
+"size": "11-50",
+"checked": 1796972626
 },
 "Winland Foods": {
 "size": "501-1,000",
