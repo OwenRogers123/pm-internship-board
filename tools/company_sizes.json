@@ -1648,8 +1648,8 @@
 "checked": 1792087921
 },
 "Bracco": {
-"size": null,
-"checked": 1794518676
+"size": "1,001-5,000",
+"checked": 1797140081
 },
 "Bracebridge Capital": {
 "size": "51-200",
@@ -2538,6 +2538,10 @@
 "Colorado State University": {
 "size": "10,001+",
 "checked": 1796507417
+},
+"Columbia Sportswear Company": {
+"size": "1,001-5,000",
+"checked": 1797140081
 },
 "Comfort Systems USA": {
 "size": "1,001-5,000",
@@ -3985,7 +3989,7 @@
 },
 "First Quality": {
 "size": null,
-"checked": 1793128856
+"checked": 1797140081
 },
 "First Resonance": {
 "size": null,
@@ -4137,7 +4141,7 @@
 },
 "Fresenius Medical Care": {
 "size": null,
-"checked": 1793128856
+"checked": 1797140081
 },
 "FreshCut Paper": {
 "size": null,
@@ -5245,7 +5249,7 @@
 },
 "InsCipher": {
 "size": null,
-"checked": 1794518676
+"checked": 1797140081
 },
 "Insomniac": {
 "size": "1,001-5,000",
@@ -5448,8 +5452,8 @@
 "checked": 1795733700
 },
 "JBT Marel": {
-"size": null,
-"checked": 1794518676
+"size": "10,001+",
+"checked": 1797140081
 },
 "JINGDONG": {
 "size": "10,001+",
@@ -5913,7 +5917,7 @@
 },
 "Lean TECHniques": {
 "size": null,
-"checked": 1794518676
+"checked": 1797140081
 },
 "Legend Biotech": {
 "size": "1,001-5,000",
@@ -6852,8 +6856,8 @@
 "checked": 1792607595
 },
 "NEC Software Solutions": {
-"size": null,
-"checked": 1794518676
+"size": "1,001-5,000",
+"checked": 1797140081
 },
 "NIKE, Inc.": {
 "size": null,
@@ -6873,7 +6877,7 @@
 },
 "NOX METALS": {
 "size": null,
-"checked": 1794518676
+"checked": 1797140081
 },
 "NRDC": {
 "size": "501-1,000",
@@ -7181,7 +7185,7 @@
 },
 "Northeastern Illinois University": {
 "size": null,
-"checked": 1794518676
+"checked": 1797140081
 },
 "Northeastern University": {
 "size": "5,001-10,000",
@@ -8004,8 +8008,8 @@
 "checked": 1790968163
 },
 "Primoris Services": {
-"size": null,
-"checked": 1794518676
+"size": "10,001+",
+"checked": 1797140081
 },
 "Principal Financial Group": {
 "size": "10,001+",
@@ -8893,7 +8897,7 @@
 },
 "San Francisco Data": {
 "size": null,
-"checked": 1794518676
+"checked": 1797140081
 },
 "Sandia National Laboratories": {
 "size": null,
@@ -10275,6 +10279,10 @@
 "size": "5,001-10,000",
 "checked": 1790368289
 },
+"Tiffany & Co.": {
+"size": "10,001+",
+"checked": 1797140081
+},
 "Tighe & Bond": {
 "size": "201-500",
 "checked": 1790368289
@@ -10929,7 +10937,7 @@
 },
 "VersaDesk": {
 "size": null,
-"checked": 1794518676
+"checked": 1797140081
 },
 "Versant": {
 "size": "201-500",
