@@ -123,6 +123,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"AMETEK": {
+"size": "5,001-10,000",
+"checked": 1797333520
+},
 "AMH": {
 "size": null,
 "checked": 1790795091
@@ -158,6 +162,10 @@
 "ASML": {
 "size": "10,001+",
 "checked": 1790488033
+},
+"ASRC Federal": {
+"size": "5,001-10,000",
+"checked": 1797333520
 },
 "AT&T": {
 "size": null,
@@ -323,6 +331,10 @@
 "size": "501-1,000",
 "checked": 1795125856
 },
+"Aevius Labs": {
+"size": "1-10",
+"checked": 1797333520
+},
 "Affirm": {
 "size": "1,001-5,000",
 "checked": 1791050014
@@ -410,6 +422,10 @@
 "Alcon": {
 "size": "10,001+",
 "checked": 1790488033
+},
+"Alexander Group": {
+"size": "201-500",
+"checked": 1797333520
 },
 "Alexion": {
 "size": "5,001-10,000",
@@ -516,8 +532,8 @@
 "checked": 1790368289
 },
 "Altera": {
-"size": null,
-"checked": 1794682855
+"size": "1,001-5,000",
+"checked": 1797333520
 },
 "Altera Corporation": {
 "size": null,
@@ -608,8 +624,8 @@
 "checked": 1791656720
 },
 "American University": {
-"size": null,
-"checked": 1794682855
+"size": "1,001-5,000",
+"checked": 1797333520
 },
 "Ameriprise Financial": {
 "size": "10,001+",
@@ -771,6 +787,10 @@
 "size": "1,001-5,000",
 "checked": 1790488033
 },
+"Aptima": {
+"size": "51-200",
+"checked": 1797333520
+},
 "Aptiv": {
 "size": "10,001+",
 "checked": 1790368289
@@ -806,6 +826,10 @@
 "Arch Capital Group": {
 "size": null,
 "checked": 1795647710
+},
+"ArchWell Health": {
+"size": "501-1,000",
+"checked": 1797333520
 },
 "Arconic": {
 "size": "1,001-5,000",
@@ -903,6 +927,10 @@
 "size": "1,001-5,000",
 "checked": 1796972626
 },
+"Ascend Learning": {
+"size": "5,001-10,000",
+"checked": 1797333520
+},
 "Ascend Performance Materials ": {
 "size": "1,001-5,000",
 "checked": 1790532964
@@ -926,6 +954,10 @@
 "AspenTech": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"Aspida": {
+"size": "51-200",
+"checked": 1797333520
 },
 "AssetWorks": {
 "size": "201-500",
@@ -1571,6 +1603,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Bombardier": {
+"size": "10,001+",
+"checked": 1797333520
+},
 "Bonsai Robotics": {
 "size": "51-200",
 "checked": 1791402735
@@ -1602,6 +1638,10 @@
 "Bose": {
 "size": "5,001-10,000",
 "checked": 1791488897
+},
+"Boskalis": {
+"size": "5,001-10,000",
+"checked": 1797333520
 },
 "Boson Ai": {
 "size": "11-50",
@@ -1895,6 +1935,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"CNX Resources": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "COUNTRY Financial": {
 "size": "5,001-10,000",
 "checked": 1790368289
@@ -2079,6 +2123,10 @@
 "size": "11-50",
 "checked": 1794682855
 },
+"Carnival Corporation": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "Carpenter Technology": {
 "size": "1,001-5,000",
 "checked": 1795901937
@@ -2130,6 +2178,10 @@
 "Cboe": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"Celestica": {
+"size": "10,001+",
+"checked": 1797333520
 },
 "Cell Signaling Technology": {
 "size": "1,001-5,000",
@@ -2383,6 +2435,10 @@
 "size": "1,001-5,000",
 "checked": 1792520784
 },
+"City of Greeley": {
+"size": "501-1,000",
+"checked": 1797333520
+},
 "City of New Braunfels": {
 "size": null,
 "checked": 1796507417
@@ -2398,6 +2454,10 @@
 "City of Virginia Beach": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"City of Woodstock": {
+"size": null,
+"checked": 1797333520
 },
 "Clarios": {
 "size": "5,001-10,000",
@@ -2466,6 +2526,10 @@
 "CoBank": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"CoServ": {
+"size": "201-500",
+"checked": 1797333520
 },
 "CoStar Group": {
 "size": "5,001-10,000",
@@ -2566,6 +2630,10 @@
 "Commonwealth Fusion Systems": {
 "size": "1,001-5,000",
 "checked": 1792173405
+},
+"Commonwealth of Massachusetts": {
+"size": "10,001+",
+"checked": 1797333520
 },
 "Commure": {
 "size": "1,001-5,000",
@@ -2775,6 +2843,10 @@
 "size": "1,001-5,000",
 "checked": 1790488033
 },
+"Crocs": {
+"size": "5,001-10,000",
+"checked": 1797333520
+},
 "CrossCountry Mortgage": {
 "size": "5,001-10,000",
 "checked": 1790488253
@@ -2882,6 +2954,10 @@
 "DLR Group": {
 "size": "1-10",
 "checked": 1794953396
+},
+"DMC Engineering": {
+"size": "201-500",
+"checked": 1797333520
 },
 "DP World": {
 "size": "10,001+",
@@ -3683,6 +3759,10 @@
 "size": "10,001+",
 "checked": 1790488033
 },
+"Ewing Marion Kauffman Foundation": {
+"size": null,
+"checked": 1797333520
+},
 "Exa": {
 "size": "201-500",
 "checked": 1791488897
@@ -3838,6 +3918,10 @@
 "Faraday Future": {
 "size": "501-1,000",
 "checked": 1790488033
+},
+"Farm Credit Bank of Texas": {
+"size": "201-500",
+"checked": 1797333520
 },
 "Farmer Focus": {
 "size": "201-500",
@@ -4055,6 +4139,10 @@
 "size": "501-1,000",
 "checked": 1794603049
 },
+"Foot Locker": {
+"size": "5,001-10,000",
+"checked": 1797333520
+},
 "Ford Motor Company": {
 "size": "10,001+",
 "checked": 1795211105
@@ -4127,6 +4215,10 @@
 "size": "10,001+",
 "checked": 1794682855
 },
+"Frazer-Nash Consultancy": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "Freddie Mac": {
 "size": "5,001-10,000",
 "checked": 1790368289
@@ -4182,6 +4274,10 @@
 "GAF": {
 "size": "1,001-5,000",
 "checked": 1791922262
+},
+"GAI Consultants": {
+"size": "1,001-5,000",
+"checked": 1797333520
 },
 "GCI": {
 "size": null,
@@ -4419,6 +4515,10 @@
 "size": "501-1,000",
 "checked": 1790488033
 },
+"Give and Go": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "Glean": {
 "size": "1,001-5,000",
 "checked": 1790882735
@@ -4434,6 +4534,10 @@
 "Global Infrastructure": {
 "size": "201-500",
 "checked": 1790488371
+},
+"Global Partners": {
+"size": "51-200",
+"checked": 1797333520
 },
 "Global Payments": {
 "size": "10,001+",
@@ -4586,6 +4690,10 @@
 "Guardian Life": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"Guardify": {
+"size": "11-50",
+"checked": 1797333520
 },
 "GuidePoint Security": {
 "size": "1,001-5,000",
@@ -4862,6 +4970,14 @@
 "HeyGen": {
 "size": "201-500",
 "checked": 1795733700
+},
+"HiArc": {
+"size": "51-200",
+"checked": 1797333520
+},
+"HighTower Advisors": {
+"size": null,
+"checked": 1797333520
 },
 "Highgate": {
 "size": "1,001-5,000",
@@ -5163,6 +5279,10 @@
 "size": "1,001-5,000",
 "checked": 1791656720
 },
+"Illinois Housing Development Authority": {
+"size": null,
+"checked": 1797333520
+},
 "Illinois Tool Works": {
 "size": "5,001-10,000",
 "checked": 1790368289
@@ -5202,6 +5322,10 @@
 "Indiana University Foundation": {
 "size": null,
 "checked": 1796700460
+},
+"Indianapolis Colts": {
+"size": "501-1,000",
+"checked": 1797333520
 },
 "Indie": {
 "size": "201-500",
@@ -5335,6 +5459,10 @@
 "size": "501-1,000",
 "checked": 1790488033
 },
+"Interactive Brokers": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "Intercept": {
 "size": "51-200",
 "checked": 1795901937
@@ -5414,6 +5542,10 @@
 "Investissement Qu\u00e9bec": {
 "size": "1,001-5,000",
 "checked": 1797058852
+},
+"Investment Company Institute": {
+"size": "201-500",
+"checked": 1797333520
 },
 "Investment Management Corporation of Ontario": {
 "size": "201-500",
@@ -5839,6 +5971,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Kyowa Kirin": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "L.L.Bean": {
 "size": "1,001-5,000",
 "checked": 1794076715
@@ -5899,6 +6035,10 @@
 "size": "5,001-10,000",
 "checked": 1790368289
 },
+"Landmark Credit Union": {
+"size": "501-1,000",
+"checked": 1797333520
+},
 "Langan Engineering & Environmental Services": {
 "size": "1,001-5,000",
 "checked": 1796315206
@@ -5922,6 +6062,10 @@
 "Lean TECHniques": {
 "size": null,
 "checked": 1797140081
+},
+"Legence": {
+"size": "1,001-5,000",
+"checked": 1797333520
 },
 "Legend Biotech": {
 "size": "1,001-5,000",
@@ -6014,6 +6158,10 @@
 "Lightmatter": {
 "size": "201-500",
 "checked": 1790368289
+},
+"Lilly USA": {
+"size": "10,001+",
+"checked": 1797333520
 },
 "Lineage Logistics": {
 "size": "10,001+",
@@ -7003,6 +7151,10 @@
 "size": "51-200",
 "checked": 1792520784
 },
+"NetJets": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "Netcompany": {
 "size": "5,001-10,000",
 "checked": 1790488033
@@ -7395,6 +7547,10 @@
 "size": "1-10",
 "checked": 1795819046
 },
+"OneDigital": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "OneEthos": {
 "size": "11-50",
 "checked": 1793302238
@@ -7654,6 +7810,10 @@
 "Park National Bank": {
 "size": "501-1,000",
 "checked": 1795211105
+},
+"Parkland Health": {
+"size": "5,001-10,000",
+"checked": 1797333520
 },
 "Parsons": {
 "size": "10,001+",
@@ -8062,6 +8222,10 @@
 "Prophet": {
 "size": "501-1,000",
 "checked": 1790488033
+},
+"Propio Language Services": {
+"size": "201-500",
+"checked": 1797333520
 },
 "Protagonist": {
 "size": "11-50",
@@ -8991,6 +9155,10 @@
 "size": "1,001-5,000",
 "checked": 1790368289
 },
+"Scotiabank": {
+"size": "10,001+",
+"checked": 1797333520
+},
 "Scotts Miracle-Gro": {
 "size": "1,001-5,000",
 "checked": 1790488253
@@ -9010,6 +9178,10 @@
 "Scout Space": {
 "size": "51-200",
 "checked": 1795125856
+},
+"Seaman Corporation": {
+"size": "201-500",
+"checked": 1797333520
 },
 "SeatGeek": {
 "size": "501-1,000",
@@ -9809,7 +9981,7 @@
 },
 "Syntax": {
 "size": null,
-"checked": 1794682855
+"checked": 1797333520
 },
 "Synthesis": {
 "size": "51-200",
@@ -9915,6 +10087,10 @@
 "size": null,
 "checked": 1795733700
 },
+"TP-ICAP": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "TPG": {
 "size": "1,001-5,000",
 "checked": 1796099789
@@ -9963,9 +10139,17 @@
 "size": "1,001-5,000",
 "checked": 1796507417
 },
+"Tahoe Therapeutics": {
+"size": "11-50",
+"checked": 1797333520
+},
 "Talos": {
 "size": "201-500",
 "checked": 1790368289
+},
+"Tampa International Forest Products": {
+"size": null,
+"checked": 1797333520
 },
 "Tanium": {
 "size": "1,001-5,000",
@@ -10065,7 +10249,7 @@
 },
 "Texas A&M University System": {
 "size": null,
-"checked": 1794603049
+"checked": 1797333520
 },
 "Texas Capital Bank": {
 "size": "1,001-5,000",
@@ -10207,6 +10391,10 @@
 "size": "51-200",
 "checked": 1795211105
 },
+"The State Bar of California": {
+"size": "501-1,000",
+"checked": 1797333520
+},
 "The TJX Companies, Inc.": {
 "size": null,
 "checked": 1790368289
@@ -10323,6 +10511,10 @@
 "size": "11-50",
 "checked": 1790368289
 },
+"Toll Brothers": {
+"size": "1,001-5,000",
+"checked": 1797333520
+},
 "Topgolf International": {
 "size": "10,001+",
 "checked": 1792439241
@@ -10338,6 +10530,10 @@
 "Total Quality Logistics": {
 "size": "5,001-10,000",
 "checked": 1795733700
+},
+"Touro University": {
+"size": "1,001-5,000",
+"checked": 1797333520
 },
 "Tower Research Capital": {
 "size": "1,001-5,000",
@@ -11067,6 +11263,10 @@
 "size": "51-200",
 "checked": 1790368289
 },
+"Vontier": {
+"size": "5,001-10,000",
+"checked": 1797333520
+},
 "Voya Financial": {
 "size": "5,001-10,000",
 "checked": 1795819046
@@ -11499,6 +11699,10 @@
 "size": "51-200",
 "checked": 1795733700
 },
+"Xscape Photonics": {
+"size": "51-200",
+"checked": 1797333520
+},
 "Xsolla": {
 "size": "501-1,000",
 "checked": 1790368289
@@ -11514,6 +11718,10 @@
 "Yamaha Motor US": {
 "size": null,
 "checked": 1790368289
+},
+"York Space Systems": {
+"size": "201-500",
+"checked": 1797333520
 },
 "Yotta Labs": {
 "size": "1-10",
