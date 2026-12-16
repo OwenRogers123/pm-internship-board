@@ -379,6 +379,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Air Space Intelligence": {
+"size": "201-500",
+"checked": 1797404219
+},
 "Airbnb": {
 "size": "5,001-10,000",
 "checked": 1792087921
@@ -394,6 +398,10 @@
 "Airgas": {
 "size": "5,001-10,000",
 "checked": 1790488033
+},
+"Akamai Technologies": {
+"size": "10,001+",
+"checked": 1797404219
 },
 "Akuna Capital": {
 "size": "501-1,000",
@@ -698,6 +706,10 @@
 "Angel City": {
 "size": "201-500",
 "checked": 1792173405
+},
+"Angi": {
+"size": "1,001-5,000",
+"checked": 1797404219
 },
 "Anheuser-Busch": {
 "size": "5,001-10,000",
@@ -2587,6 +2599,10 @@
 "size": "1,001-5,000",
 "checked": 1792693673
 },
+"Collaborative Robotics": {
+"size": "201-500",
+"checked": 1797404219
+},
 "Collier Aerospace": {
 "size": "11-50",
 "checked": 1790368289
@@ -2738,6 +2754,10 @@
 "Coram AI": {
 "size": "51-200",
 "checked": 1790488033
+},
+"Corcept Therapeutics": {
+"size": "501-1,000",
+"checked": 1797404219
 },
 "Core & Main": {
 "size": null,
@@ -2897,7 +2917,7 @@
 },
 "Curtiss-Wright Corporation": {
 "size": null,
-"checked": 1793128856
+"checked": 1797404219
 },
 "Cushman & Wakefield": {
 "size": "10,001+",
@@ -4247,6 +4267,10 @@
 "size": "10,001+",
 "checked": 1790488033
 },
+"Frontier Economics": {
+"size": "501-1,000",
+"checked": 1797404219
+},
 "Frost": {
 "size": "1,001-5,000",
 "checked": 1790488033
@@ -4927,6 +4951,10 @@
 "size": "501-1,000",
 "checked": 1790532964
 },
+"Henry Ford Health": {
+"size": "10,001+",
+"checked": 1797404219
+},
 "Henry Schein": {
 "size": "10,001+",
 "checked": 1790368289
@@ -5398,6 +5426,10 @@
 "InstaLILY": {
 "size": "51-200",
 "checked": 1790488033
+},
+"Instacart": {
+"size": "1,001-5,000",
+"checked": 1797404219
 },
 "Instawork": {
 "size": "1,001-5,000",
@@ -6019,6 +6051,10 @@
 "size": "201-500",
 "checked": 1790488033
 },
+"Lactalis": {
+"size": "10,001+",
+"checked": 1797404219
+},
 "Lake Michigan Credit Union": {
 "size": "1,001-5,000",
 "checked": 1791922262
@@ -6038,6 +6074,10 @@
 "Landmark Credit Union": {
 "size": "501-1,000",
 "checked": 1797333520
+},
+"Lands' End": {
+"size": null,
+"checked": 1797404219
 },
 "Langan Engineering & Environmental Services": {
 "size": "1,001-5,000",
@@ -6431,6 +6471,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Mariana Minerals": {
+"size": "201-500",
+"checked": 1797404219
+},
 "Marias Technology": {
 "size": null,
 "checked": 1795211105
@@ -6798,6 +6842,10 @@
 "Minerals Technologies": {
 "size": "501-1,000",
 "checked": 1793912394
+},
+"MiniMed": {
+"size": "1,001-5,000",
+"checked": 1797404219
 },
 "Minitab": {
 "size": "201-500",
@@ -7467,6 +7515,10 @@
 "size": "1,001-5,000",
 "checked": 1790488371
 },
+"ORAU": {
+"size": "501-1,000",
+"checked": 1797404219
+},
 "OU Health": {
 "size": "1,001-5,000",
 "checked": 1790488253
@@ -7508,8 +7560,8 @@
 "checked": 1790488033
 },
 "Ohio State University": {
-"size": null,
-"checked": 1793387313
+"size": "10,001+",
+"checked": 1797404219
 },
 "Ohiohealth": {
 "size": null,
@@ -8390,6 +8442,10 @@
 "RF-SMART": {
 "size": "201-500",
 "checked": 1790368289
+},
+"RFA Engineering": {
+"size": null,
+"checked": 1797404219
 },
 "RFCUNY": {
 "size": "1,001-5,000",
@@ -9414,6 +9470,10 @@
 "Silicon Laboratories": {
 "size": "1,001-5,000",
 "checked": 1790488253
+},
+"Silna Health": {
+"size": "51-200",
+"checked": 1797404219
 },
 "SimVentions": {
 "size": "201-500",
@@ -11191,6 +11251,10 @@
 "size": "501-1,000",
 "checked": 1793302238
 },
+"Videojet": {
+"size": "1,001-5,000",
+"checked": 1797404219
+},
 "Viget": {
 "size": "51-200",
 "checked": 1791573913
@@ -11306,6 +11370,10 @@
 "WPP Media": {
 "size": "51-200",
 "checked": 1790488033
+},
+"WPS Health Solutions": {
+"size": "1,001-5,000",
+"checked": 1797404219
 },
 "WSFS Bank": {
 "size": "1,001-5,000",
@@ -11487,6 +11555,10 @@
 "size": "10,001+",
 "checked": 1795379952
 },
+"Western Magnetics": {
+"size": "11-50",
+"checked": 1797404219
+},
 "Western National Insurance": {
 "size": "501-1,000",
 "checked": 1790486647
@@ -11514,6 +11586,10 @@
 "Wheely": {
 "size": "201-500",
 "checked": 1790488033
+},
+"Whisker": {
+"size": "501-1,000",
+"checked": 1797404219
 },
 "White Cap Supply Holdings": {
 "size": "5,001-10,000",
@@ -11906,6 +11982,10 @@
 "stow Group": {
 "size": "501-1,000",
 "checked": 1796421325
+},
+"tarte cosmetics": {
+"size": null,
+"checked": 1797404219
 },
 "thyssenkrupp": {
 "size": "10,001+",
