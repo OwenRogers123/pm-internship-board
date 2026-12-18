@@ -943,6 +943,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Arup": {
+"size": "10,001+",
+"checked": 1797619469
+},
 "Asana": {
 "size": "1,001-5,000",
 "checked": 1796972626
@@ -1704,8 +1708,8 @@
 "checked": 1794871064
 },
 "Bound": {
-"size": null,
-"checked": 1794953396
+"size": "51-200",
+"checked": 1797619469
 },
 "Box": {
 "size": "1,001-5,000",
@@ -2081,7 +2085,7 @@
 },
 "Canyon AeroConnect": {
 "size": null,
-"checked": 1794953396
+"checked": 1797619469
 },
 "CapTech Consulting": {
 "size": "1,001-5,000",
@@ -2731,6 +2735,10 @@
 "size": "10,001+",
 "checked": 1790488033
 },
+"Continental Properties": {
+"size": "201-500",
+"checked": 1797619469
+},
 "Continental Resources": {
 "size": "1,001-5,000",
 "checked": 1790368289
@@ -2814,6 +2822,10 @@
 "Correlation One": {
 "size": "501-1,000",
 "checked": 1790368289
+},
+"Corsair": {
+"size": "1,001-5,000",
+"checked": 1797619469
 },
 "Corteva": {
 "size": "10,001+",
@@ -3669,7 +3681,7 @@
 },
 "Envita Solutions": {
 "size": null,
-"checked": 1794603049
+"checked": 1797619469
 },
 "Envoy": {
 "size": "201-500",
@@ -3843,6 +3855,10 @@
 "size": "1-10",
 "checked": 1797533711
 },
+"Extant Aerospace": {
+"size": "51-200",
+"checked": 1797619469
+},
 "Extreme Networks": {
 "size": "1,001-5,000",
 "checked": 1790627436
@@ -3893,7 +3909,7 @@
 },
 "FPWA": {
 "size": null,
-"checked": 1794953396
+"checked": 1797619469
 },
 "FSH Technologies": {
 "size": "11-50",
@@ -5967,6 +5983,10 @@
 "size": null,
 "checked": 1793128856
 },
+"Kira": {
+"size": null,
+"checked": 1797619469
+},
 "Kiss Products": {
 "size": "501-1,000",
 "checked": 1794518676
@@ -6022,6 +6042,10 @@
 "Konica Minolta Business Solutions": {
 "size": null,
 "checked": 1793044280
+},
+"Kontoor Brands": {
+"size": "1,001-5,000",
+"checked": 1797619469
 },
 "Koppers": {
 "size": "1,001-5,000",
@@ -6146,6 +6170,10 @@
 "Lean TECHniques": {
 "size": null,
 "checked": 1797140081
+},
+"Learfield": {
+"size": "501-1,000",
+"checked": 1797619469
 },
 "Legence": {
 "size": "1,001-5,000",
@@ -6347,6 +6375,10 @@
 "size": "1,001-5,000",
 "checked": 1796878757
 },
+"Lozier": {
+"size": "1,001-5,000",
+"checked": 1797619469
+},
 "Lucid": {
 "size": "1,001-5,000",
 "checked": 1795125856
@@ -6374,6 +6406,10 @@
 "Lutron Electronics": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"Lux Aeterna": {
+"size": "11-50",
+"checked": 1797619469
 },
 "Lyft": {
 "size": "10,001+",
@@ -6678,6 +6714,10 @@
 "McWane": {
 "size": "201-500",
 "checked": 1790488033
+},
+"Medical Associates Clinic & Health Plans": {
+"size": null,
+"checked": 1797619469
 },
 "Medical College of Wisconsin": {
 "size": "5,001-10,000",
@@ -7285,7 +7325,7 @@
 },
 "NeuroSpark": {
 "size": null,
-"checked": 1794953396
+"checked": 1797619469
 },
 "New Flyer": {
 "size": "1-10",
@@ -7560,8 +7600,8 @@
 "checked": 1793302238
 },
 "OMERS": {
-"size": null,
-"checked": 1791235661
+"size": "1,001-5,000",
+"checked": 1797619469
 },
 "ONE Finance": {
 "size": "1,001-5,000",
@@ -7798,6 +7838,10 @@
 "PNC Financial Services": {
 "size": "10,001+",
 "checked": 1790488033
+},
+"PODS": {
+"size": "1,001-5,000",
+"checked": 1797619469
 },
 "POET": {
 "size": "1,001-5,000",
@@ -8759,6 +8803,10 @@
 "size": "1,001-5,000",
 "checked": 1791842625
 },
+"Resources for the Future": {
+"size": "51-200",
+"checked": 1797619469
+},
 "Resultant": {
 "size": "201-500",
 "checked": 1790368289
@@ -8861,7 +8909,7 @@
 },
 "Road Commission for Oakland County": {
 "size": null,
-"checked": 1794953396
+"checked": 1797619469
 },
 "Robert Bosch Venture Capital": {
 "size": "201-500",
@@ -9062,6 +9110,10 @@
 "SHOPLINE": {
 "size": "501-1,000",
 "checked": 1794431572
+},
+"SIDEARM Sports": {
+"size": "51-200",
+"checked": 1797619469
 },
 "SJI": {
 "size": "501-1,000",
@@ -10658,6 +10710,10 @@
 "Torch Technologies": {
 "size": "1,001-5,000",
 "checked": 1796700460
+},
+"Toshiba America Electronic Components": {
+"size": "201-500",
+"checked": 1797619469
 },
 "Toshiba Global Commerce": {
 "size": "1,001-5,000",
