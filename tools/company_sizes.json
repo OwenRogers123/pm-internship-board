@@ -1455,6 +1455,10 @@
 "size": "10,001+",
 "checked": 1790488033
 },
+"Bessemer Trust": {
+"size": null,
+"checked": 1797970735
+},
 "Best Egg": {
 "size": "501-1,000",
 "checked": 1795647710
@@ -2175,6 +2179,10 @@
 "size": "1,001-5,000",
 "checked": 1794603049
 },
+"Carlsberg Britvic": {
+"size": null,
+"checked": 1797970735
+},
 "Carnegie Mellon University": {
 "size": "11-50",
 "checked": 1794682855
@@ -2802,6 +2810,10 @@
 "Coram AI": {
 "size": "51-200",
 "checked": 1790488033
+},
+"Corbion": {
+"size": "1,001-5,000",
+"checked": 1797970735
 },
 "Corcept Therapeutics": {
 "size": "501-1,000",
@@ -3507,6 +3519,10 @@
 "size": "1,001-5,000",
 "checked": 1790488253
 },
+"Echo Neurotechnologies": {
+"size": null,
+"checked": 1797970735
+},
 "Echodyne": {
 "size": "201-500",
 "checked": 1797058852
@@ -3562,6 +3578,10 @@
 "Elekta": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"Element Biosciences": {
+"size": "201-500",
+"checked": 1797970735
 },
 "Element Fleet Management": {
 "size": "1,001-5,000",
@@ -4455,6 +4475,10 @@
 "size": "201-500",
 "checked": 1790368289
 },
+"GVF Group": {
+"size": null,
+"checked": 1797970735
+},
 "Gables Residential": {
 "size": null,
 "checked": 1790488253
@@ -4490,6 +4514,10 @@
 "Gas South": {
 "size": "201-500",
 "checked": 1790968163
+},
+"Gauss Management Research & Engineering": {
+"size": null,
+"checked": 1797970735
 },
 "Gearset": {
 "size": "201-500",
@@ -5655,6 +5683,10 @@
 "size": "11-50",
 "checked": 1793996506
 },
+"Intrepid Control Systems": {
+"size": "51-200",
+"checked": 1797970735
+},
 "Intropic": {
 "size": "51-200",
 "checked": 1796700460
@@ -6246,6 +6278,10 @@
 "Learfield Amplify": {
 "size": "51-200",
 "checked": 1797703950
+},
+"Legal & General": {
+"size": null,
+"checked": 1797970735
 },
 "Legence": {
 "size": "1,001-5,000",
@@ -8131,6 +8167,10 @@
 "size": null,
 "checked": 1793128856
 },
+"Pennon": {
+"size": null,
+"checked": 1797970735
+},
 "Pennsylvania State University": {
 "size": null,
 "checked": 1795647710
@@ -8218,6 +8258,10 @@
 "Phoebe": {
 "size": "11-50",
 "checked": 1790488033
+},
+"Phoenix Contact": {
+"size": "5,001-10,000",
+"checked": 1797970735
 },
 "Phonic": {
 "size": "11-50",
@@ -8711,6 +8755,10 @@
 "size": null,
 "checked": 1795647710
 },
+"Rally Assets": {
+"size": "11-50",
+"checked": 1797970735
+},
 "Ramboll": {
 "size": "10,001+",
 "checked": 1790488033
@@ -8967,6 +9015,10 @@
 "size": "201-500",
 "checked": 1796972626
 },
+"Riddell": {
+"size": "501-1,000",
+"checked": 1797970735
+},
 "Ridgeline": {
 "size": "201-500",
 "checked": 1790368289
@@ -9082,6 +9134,10 @@
 "Rolls-Royce": {
 "size": "10,001+",
 "checked": 1790488033
+},
+"Rolls-Royce Motorcars": {
+"size": null,
+"checked": 1797970735
 },
 "RosaicLabs": {
 "size": "1-10",
@@ -9411,6 +9467,10 @@
 "size": "1,001-5,000",
 "checked": 1790488033
 },
+"Savannah River National Laboratory": {
+"size": "501-1,000",
+"checked": 1797970735
+},
 "Saviynt": {
 "size": "1,001-5,000",
 "checked": 1793128856
@@ -9475,6 +9535,10 @@
 "size": "51-200",
 "checked": 1795125856
 },
+"Seagate Technology": {
+"size": "10,001+",
+"checked": 1797970735
+},
 "Seaman Corporation": {
 "size": "201-500",
 "checked": 1797333520
@@ -9510,6 +9574,10 @@
 "Selective Insurance": {
 "size": "1,001-5,000",
 "checked": 1794343573
+},
+"Self-Help Credit Union": {
+"size": "1,001-5,000",
+"checked": 1797970735
 },
 "Semgrep": {
 "size": "201-500",
@@ -10491,6 +10559,10 @@
 "size": "501-1,000",
 "checked": 1792439241
 },
+"Techo-Bloc": {
+"size": "201-500",
+"checked": 1797970735
+},
 "Techtronic Industries": {
 "size": "5,001-10,000",
 "checked": 1790532964
@@ -11159,6 +11231,10 @@
 "size": "201-500",
 "checked": 1796214168
 },
+"United Imaging Healthcare": {
+"size": "1,001-5,000",
+"checked": 1797970735
+},
 "United Launch Alliance": {
 "size": "1,001-5,000",
 "checked": 1790368289
@@ -11339,6 +11415,10 @@
 "size": "201-500",
 "checked": 1793387313
 },
+"Vallourec": {
+"size": "5,001-10,000",
+"checked": 1797970735
+},
 "Valmont": {
 "size": "1,001-5,000",
 "checked": 1790488033
@@ -11474,6 +11554,10 @@
 "Vertiv": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"Vertosoft": {
+"size": "51-200",
+"checked": 1797970735
 },
 "Vestmark": {
 "size": "201-500",
@@ -11614,6 +11698,10 @@
 "WEC Energy Group": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"WEG": {
+"size": "10,001+",
+"checked": 1797970735
 },
 "WEP Clinical": {
 "size": "201-500",
@@ -11818,6 +11906,10 @@
 "Western Magnetics": {
 "size": "11-50",
 "checked": 1797404219
+},
+"Western Midstream": {
+"size": "501-1,000",
+"checked": 1797970735
 },
 "Western National Insurance": {
 "size": "501-1,000",
