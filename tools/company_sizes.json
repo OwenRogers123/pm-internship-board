@@ -59,6 +59,10 @@
 "size": "11-50",
 "checked": 1793128856
 },
+"ACS Technologies": {
+"size": null,
+"checked": 1798397230
+},
 "ADT": {
 "size": "10,001+",
 "checked": 1791922262
@@ -100,8 +104,8 @@
 "checked": 1790488033
 },
 "ALTEN Mexico": {
-"size": null,
-"checked": 1795733700
+"size": "501-1,000",
+"checked": 1798397230
 },
 "AMA": {
 "size": "1,001-5,000",
@@ -307,6 +311,10 @@
 "size": "10,001+",
 "checked": 1795379952
 },
+"Advanced Assembly Products": {
+"size": null,
+"checked": 1798397230
+},
 "Advanced Energy": {
 "size": "5,001-10,000",
 "checked": 1792693673
@@ -394,6 +402,10 @@
 "Air Space Intelligence": {
 "size": "201-500",
 "checked": 1797404219
+},
+"Air Transport Services Group": {
+"size": "51-200",
+"checked": 1798397230
 },
 "AirCapture": {
 "size": "51-200",
@@ -632,8 +644,8 @@
 "checked": 1790532964
 },
 "American Century Investments": {
-"size": null,
-"checked": 1795733700
+"size": "1,001-5,000",
+"checked": 1798397230
 },
 "American Electric Power": {
 "size": "10,001+",
@@ -651,6 +663,10 @@
 "size": "1,001-5,000",
 "checked": 1790488371
 },
+"American Industrial Transport": {
+"size": "501-1,000",
+"checked": 1798397230
+},
 "American Institutes for Research": {
 "size": "1,001-5,000",
 "checked": 1797058852
@@ -662,6 +678,10 @@
 "American Red Cross": {
 "size": "10,001+",
 "checked": 1791656720
+},
+"American Society of Anesthesiologists": {
+"size": null,
+"checked": 1798397230
 },
 "American University": {
 "size": "1,001-5,000",
@@ -945,7 +965,7 @@
 },
 "Arizona State University": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Arkansas Blue Cross": {
 "size": "1,001-5,000",
@@ -1276,8 +1296,8 @@
 "checked": 1795562829
 },
 "BGE": {
-"size": null,
-"checked": 1795733700
+"size": "1,001-5,000",
+"checked": 1798397230
 },
 "BJ's Wholesale Club": {
 "size": null,
@@ -1867,6 +1887,10 @@
 "size": "51-200",
 "checked": 1790488033
 },
+"Brewer Science": {
+"size": null,
+"checked": 1798397230
+},
 "Brex": {
 "size": "1,001-5,000",
 "checked": 1794266520
@@ -2066,6 +2090,10 @@
 "CIBC": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"CLEAR": {
+"size": "1,001-5,000",
+"checked": 1798397230
 },
 "CLO Virtual Fashion": {
 "size": "201-500",
@@ -2399,6 +2427,10 @@
 "size": "1,001-5,000",
 "checked": 1790532964
 },
+"Central Arizona Project": {
+"size": null,
+"checked": 1798397230
+},
 "Central Hudson": {
 "size": "1-10",
 "checked": 1790488253
@@ -2607,6 +2639,10 @@
 "size": "10,001+",
 "checked": 1793996506
 },
+"City of Altamonte Springs": {
+"size": null,
+"checked": 1798397230
+},
 "City of Austin": {
 "size": "5,001-10,000",
 "checked": 1790488033
@@ -2627,17 +2663,37 @@
 "size": "501-1,000",
 "checked": 1797333520
 },
+"City of Huntsville": {
+"size": null,
+"checked": 1798397230
+},
 "City of Lawrence, Kansas": {
 "size": null,
 "checked": 1798310652
+},
+"City of Mountain View": {
+"size": null,
+"checked": 1798397230
 },
 "City of New Braunfels": {
 "size": null,
 "checked": 1796507417
 },
+"City of Panama City Beach": {
+"size": null,
+"checked": 1798397230
+},
 "City of Philadelphia": {
 "size": "10,001+",
 "checked": 1796878757
+},
+"City of Redlands": {
+"size": null,
+"checked": 1798397230
+},
+"City of Saint Paul": {
+"size": null,
+"checked": 1798397230
 },
 "City of Vancouver": {
 "size": "1,001-5,000",
@@ -2650,6 +2706,10 @@
 "City of Woodstock": {
 "size": null,
 "checked": 1797333520
+},
+"Civitech": {
+"size": "51-200",
+"checked": 1798397230
 },
 "Clarios": {
 "size": "5,001-10,000",
@@ -3045,7 +3105,7 @@
 },
 "Cowboy Space": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Cox": {
 "size": "10,001+",
@@ -3101,7 +3161,7 @@
 },
 "Crown Innovations": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Crum & Forster Insurance": {
 "size": "1,001-5,000",
@@ -3150,6 +3210,10 @@
 "Customers Bank": {
 "size": "501-1,000",
 "checked": 1790488371
+},
+"Cuyahoga Community College": {
+"size": null,
+"checked": 1798397230
 },
 "Cvent": {
 "size": "5,001-10,000",
@@ -3287,9 +3351,17 @@
 "size": "501-1,000",
 "checked": 1790488033
 },
+"Dare": {
+"size": "201-500",
+"checked": 1798397230
+},
 "Dark Wolf Solutions": {
 "size": "201-500",
 "checked": 1790488033
+},
+"Data Device Corporation": {
+"size": null,
+"checked": 1798397230
 },
 "DataRobot": {
 "size": "501-1,000",
@@ -3478,6 +3550,10 @@
 "Dimensional Fund Advisors": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"Dimensional Innovations": {
+"size": null,
+"checked": 1798397230
 },
 "Direct Agents": {
 "size": "51-200",
@@ -4211,6 +4287,10 @@
 "size": "1,001-5,000",
 "checked": 1791573913
 },
+"Fairfax Water": {
+"size": null,
+"checked": 1798397230
+},
 "Fairlife": {
 "size": "201-500",
 "checked": 1790488033
@@ -4423,6 +4503,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Fishbeck": {
+"size": null,
+"checked": 1798397230
+},
 "Fisher Investments": {
 "size": "5,001-10,000",
 "checked": 1790368289
@@ -4457,7 +4541,7 @@
 },
 "Flint": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Florida Atlantic University": {
 "size": null,
@@ -4860,8 +4944,8 @@
 "checked": 1796776744
 },
 "Georgian Partners Growth": {
-"size": null,
-"checked": 1795733700
+"size": "51-200",
+"checked": 1798397230
 },
 "Geotab": {
 "size": "1,001-5,000",
@@ -4878,6 +4962,10 @@
 "Ginkgo Bioworks": {
 "size": "501-1,000",
 "checked": 1790488033
+},
+"Girl Scouts of Eastern Missouri": {
+"size": null,
+"checked": 1798397230
 },
 "Give and Go": {
 "size": "1,001-5,000",
@@ -5009,7 +5097,7 @@
 },
 "GrayMatter Robotics": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Great American Insurance Company": {
 "size": "1,001-5,000",
@@ -5057,7 +5145,7 @@
 },
 "Gritt Robotics Inc": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Grow Financial Federal Credit Union": {
 "size": "201-500",
@@ -5140,8 +5228,8 @@
 "checked": 1790488033
 },
 "HCSC": {
-"size": null,
-"checked": 1795733700
+"size": "10,001+",
+"checked": 1798397230
 },
 "HCompany": {
 "size": "201-500",
@@ -5844,8 +5932,8 @@
 "checked": 1792520784
 },
 "Insperity": {
-"size": null,
-"checked": 1795733700
+"size": "5,001-10,000",
+"checked": 1798397230
 },
 "Inspire Brands": {
 "size": "10,001+",
@@ -5873,7 +5961,7 @@
 },
 "Institute of Foundation Models": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Insulet": {
 "size": "5,001-10,000",
@@ -5911,6 +5999,10 @@
 "size": "1,001-5,000",
 "checked": 1790488033
 },
+"InterMetro Industries": {
+"size": null,
+"checked": 1798397230
+},
 "InterSystems": {
 "size": "1,001-5,000",
 "checked": 1790488033
@@ -5933,7 +6025,7 @@
 },
 "Interco": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Intercontinental Exchange": {
 "size": "10,001+",
@@ -6120,8 +6212,8 @@
 "checked": 1790532964
 },
 "Jain Global": {
-"size": null,
-"checked": 1795733700
+"size": "201-500",
+"checked": 1798397230
 },
 "Jane Street": {
 "size": "1,001-5,000",
@@ -6342,6 +6434,10 @@
 "Kentucky Farm Bureau": {
 "size": "1,001-5,000",
 "checked": 1796776744
+},
+"Kentucky Personnel Cabinet": {
+"size": null,
+"checked": 1798397230
 },
 "Kepler Communications": {
 "size": "201-500",
@@ -6891,6 +6987,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Lynco Products": {
+"size": null,
+"checked": 1798397230
+},
 "M&G": {
 "size": null,
 "checked": 1793996506
@@ -6938,6 +7038,10 @@
 "MKS Instruments": {
 "size": "1,001-5,000",
 "checked": 1790368289
+},
+"MP+F": {
+"size": null,
+"checked": 1798397230
 },
 "MS Transverse Insurance Group": {
 "size": null,
@@ -7291,6 +7395,10 @@
 "size": "51-200",
 "checked": 1796700460
 },
+"Merced County": {
+"size": null,
+"checked": 1798397230
+},
 "Mercedes-Benz": {
 "size": "10,001+",
 "checked": 1790882735
@@ -7563,6 +7671,10 @@
 "size": "5,001-10,000",
 "checked": 1791573913
 },
+"MonoSol": {
+"size": "201-500",
+"checked": 1798397230
+},
 "Monolithic Power Systems": {
 "size": "1,001-5,000",
 "checked": 1790488033
@@ -7791,6 +7903,10 @@
 "size": null,
 "checked": 1796878757
 },
+"Navitas Semiconductor": {
+"size": null,
+"checked": 1798397230
+},
 "Navy Federal": {
 "size": "10,001+",
 "checked": 1790368289
@@ -7916,8 +8032,8 @@
 "checked": 1798310652
 },
 "NewYork-Presbyterian": {
-"size": null,
-"checked": 1795733700
+"size": "10,001+",
+"checked": 1798397230
 },
 "Newell Brands": {
 "size": "10,001+",
@@ -8260,8 +8376,8 @@
 "checked": 1797404219
 },
 "Ohiohealth": {
-"size": null,
-"checked": 1795733700
+"size": "10,001+",
+"checked": 1798397230
 },
 "Oil-Dri Corporation of America": {
 "size": "501-1,000",
@@ -8541,7 +8657,7 @@
 },
 "PanAgora": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Panasonic Holdings": {
 "size": null,
@@ -9086,6 +9202,10 @@
 "Publicis Groupe": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"Publishers Circulation Fulfillment": {
+"size": null,
+"checked": 1798397230
 },
 "Puma": {
 "size": "10,001+",
@@ -9698,6 +9818,10 @@
 "Rothesay": {
 "size": "501-1,000",
 "checked": 1790368289
+},
+"Roto": {
+"size": null,
+"checked": 1798397230
 },
 "Rovex Technologies": {
 "size": "11-50",
@@ -10485,7 +10609,7 @@
 },
 "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale de Surveillance (SGS)": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Soho House": {
 "size": "5,001-10,000",
@@ -10591,6 +10715,10 @@
 "size": null,
 "checked": 1790368289
 },
+"Southern California Regional Rail Authority": {
+"size": null,
+"checked": 1798397230
+},
 "Southern Farm Bureau Life Insurance": {
 "size": "501-1,000",
 "checked": 1795292782
@@ -10690,6 +10818,10 @@
 "Spotify": {
 "size": "5,001-10,000",
 "checked": 1796421325
+},
+"Spotlight": {
+"size": "201-500",
+"checked": 1798397230
 },
 "Spring Venture Group": {
 "size": "1,001-5,000",
@@ -10809,7 +10941,7 @@
 },
 "State of Wisconsin Investment Board": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Steel": {
 "size": "11-50",
@@ -11497,7 +11629,7 @@
 },
 "Think Academy International Education": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Third Bridge Group": {
 "size": "1,001-5,000",
@@ -11505,7 +11637,7 @@
 },
 "Thomas & Hutton": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "Thomson Reuters": {
 "size": "10,001+",
@@ -11749,7 +11881,7 @@
 },
 "True Anomaly": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "True Environmental": {
 "size": "1-10",
@@ -11964,8 +12096,8 @@
 "checked": 1793128856
 },
 "University of Arkansas": {
-"size": null,
-"checked": 1795733700
+"size": "5,001-10,000",
+"checked": 1798397230
 },
 "University of British Columbia": {
 "size": null,
@@ -11976,12 +12108,12 @@
 "checked": 1794431572
 },
 "University of Maryland - College Park": {
-"size": null,
-"checked": 1795733700
+"size": "10,001+",
+"checked": 1798397230
 },
 "University of Miami": {
-"size": null,
-"checked": 1795733700
+"size": "10,001+",
+"checked": 1798397230
 },
 "University of Nevada, Las Vegas": {
 "size": null,
@@ -12077,7 +12209,7 @@
 },
 "VAST": {
 "size": null,
-"checked": 1795733700
+"checked": 1798397230
 },
 "VELCO": {
 "size": "201-500",
@@ -12342,6 +12474,10 @@
 "Viking Global": {
 "size": "51-200",
 "checked": 1790368289
+},
+"Village of Hoffman Estates": {
+"size": null,
+"checked": 1798397230
 },
 "Virginia Green": {
 "size": "51-200",
