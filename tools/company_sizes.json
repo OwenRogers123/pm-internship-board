@@ -2027,6 +2027,10 @@
 "size": "1,001-5,000",
 "checked": 1790532964
 },
+"Brooks Running": {
+"size": "1,001-5,000",
+"checked": 1798674684
+},
 "Brown & Brown Insurance": {
 "size": null,
 "checked": 1795819046
@@ -2122,6 +2126,10 @@
 "CAMS": {
 "size": "1,001-5,000",
 "checked": 1795819046
+},
+"CAPITAL Services": {
+"size": null,
+"checked": 1798674684
 },
 "CARIAD": {
 "size": "1,001-5,000",
@@ -2951,6 +2959,10 @@
 "size": "10,001+",
 "checked": 1796507417
 },
+"Colorfuel": {
+"size": "1-10",
+"checked": 1798674684
+},
 "Columbia Sportswear Company": {
 "size": "1,001-5,000",
 "checked": 1797140081
@@ -3002,6 +3014,10 @@
 "Computershare": {
 "size": "5,001-10,000",
 "checked": 1794076715
+},
+"Comstock Companies": {
+"size": "51-200",
+"checked": 1798674684
 },
 "Conagra Brands": {
 "size": "10,001+",
@@ -3334,6 +3350,10 @@
 "DB E.C.O. North America": {
 "size": null,
 "checked": 1793559085
+},
+"DC Water": {
+"size": "501-1,000",
+"checked": 1798674684
 },
 "DCA Design International": {
 "size": "51-200",
@@ -4513,7 +4533,7 @@
 },
 "Fideres": {
 "size": null,
-"checked": 1795988370
+"checked": 1798674684
 },
 "Field AI": {
 "size": "201-500",
@@ -4809,7 +4829,7 @@
 },
 "Fussball Club Cincinnati LLC (\u201cFC Cincinnati\u201d)": {
 "size": null,
-"checked": 1795988370
+"checked": 1798674684
 },
 "G-20 Group": {
 "size": "11-50",
@@ -5143,6 +5163,10 @@
 "size": "201-500",
 "checked": 1790368289
 },
+"Glydways": {
+"size": "201-500",
+"checked": 1798674684
+},
 "GoDaddy": {
 "size": "5,001-10,000",
 "checked": 1790368289
@@ -5254,6 +5278,10 @@
 "Greater New York Mutual Insurance Company": {
 "size": null,
 "checked": 1798310652
+},
+"Green Bay Packaging": {
+"size": "1,001-5,000",
+"checked": 1798674684
 },
 "GreenLancer": {
 "size": "11-50",
@@ -5431,6 +5459,10 @@
 "size": "201-500",
 "checked": 1790368289
 },
+"Haemonetics": {
+"size": "1,001-5,000",
+"checked": 1798674684
+},
 "Haleon": {
 "size": "10,001+",
 "checked": 1790488033
@@ -5500,8 +5532,8 @@
 "checked": 1794953396
 },
 "Haven Studios": {
-"size": null,
-"checked": 1795988370
+"size": "201-500",
+"checked": 1798674684
 },
 "HealthCorps": {
 "size": "51-200",
@@ -6300,8 +6332,8 @@
 "checked": 1792779295
 },
 "Ivy Tech Community College": {
-"size": null,
-"checked": 1793825105
+"size": "5,001-10,000",
+"checked": 1798674684
 },
 "Ixian Robotics": {
 "size": "1-10",
@@ -6658,6 +6690,10 @@
 "Kinetic Systems": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"Kinetic Vision": {
+"size": "51-200",
+"checked": 1798674684
 },
 "King & Spalding": {
 "size": null,
@@ -7073,7 +7109,7 @@
 },
 "Loft Orbital": {
 "size": null,
-"checked": 1795988370
+"checked": 1798674684
 },
 "Logiqal": {
 "size": "11-50",
@@ -7086,6 +7122,10 @@
 "Lonza": {
 "size": "10,001+",
 "checked": 1790488033
+},
+"Loop": {
+"size": "51-200",
+"checked": 1798674684
 },
 "Loram": {
 "size": "1,001-5,000",
@@ -7218,6 +7258,10 @@
 "MIT Lincoln Laboratory": {
 "size": null,
 "checked": 1798310652
+},
+"MITRE": {
+"size": "5,001-10,000",
+"checked": 1798674684
 },
 "MKS Instruments": {
 "size": "1,001-5,000",
@@ -10219,6 +10263,10 @@
 "size": "51-200",
 "checked": 1797619469
 },
+"SIG SAUER": {
+"size": "1,001-5,000",
+"checked": 1798674684
+},
 "SJI": {
 "size": "501-1,000",
 "checked": 1794603049
@@ -11659,6 +11707,10 @@
 "size": null,
 "checked": 1798310652
 },
+"Terac": {
+"size": "1-10",
+"checked": 1798674684
+},
 "Teradyne": {
 "size": "5,001-10,000",
 "checked": 1798310652
@@ -12287,6 +12339,10 @@
 "size": "1,001-5,000",
 "checked": 1797458912
 },
+"UVA Health": {
+"size": null,
+"checked": 1798674684
+},
 "Uber": {
 "size": "10,001+",
 "checked": 1792607595
@@ -12913,7 +12969,7 @@
 },
 "Waggoner Financial": {
 "size": null,
-"checked": 1795988370
+"checked": 1798674684
 },
 "Walgreens": {
 "size": "10,001+",
