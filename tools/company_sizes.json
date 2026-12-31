@@ -275,6 +275,10 @@
 "size": "501-1,000",
 "checked": 1790488033
 },
+"Activision-Blizzard": {
+"size": "1,001-5,000",
+"checked": 1798750274
+},
 "Acuity": {
 "size": "51-200",
 "checked": 1790368289
@@ -2033,7 +2037,7 @@
 },
 "Brown & Brown Insurance": {
 "size": null,
-"checked": 1795819046
+"checked": 1798750274
 },
 "Brown Brothers Harriman": {
 "size": "5,001-10,000",
@@ -2190,6 +2194,10 @@
 "CNA Insurance": {
 "size": "5,001-10,000",
 "checked": 1791050014
+},
+"CNH Industrial": {
+"size": "10,001+",
+"checked": 1798750274
 },
 "CNO Financial Group": {
 "size": "10,001+",
@@ -3443,6 +3451,10 @@
 "size": "501-1,000",
 "checked": 1790882735
 },
+"Dalio Family Office": {
+"size": "11-50",
+"checked": 1798750274
+},
 "Dallas College": {
 "size": null,
 "checked": 1793215632
@@ -3813,7 +3825,7 @@
 },
 "Dymon Asia Capital": {
 "size": null,
-"checked": 1796099789
+"checked": 1798750274
 },
 "Dyna Robotics": {
 "size": "51-200",
@@ -4013,7 +4025,7 @@
 },
 "Emergent Holdings": {
 "size": null,
-"checked": 1796099789
+"checked": 1798750274
 },
 "Emergent Labs": {
 "size": "1-10",
@@ -5863,6 +5875,10 @@
 "size": "1-10",
 "checked": 1796878757
 },
+"Hypertherm Associates": {
+"size": "1,001-5,000",
+"checked": 1798750274
+},
 "Hyphenate": {
 "size": "11-50",
 "checked": 1795819046
@@ -5983,6 +5999,10 @@
 "size": "1,001-5,000",
 "checked": 1798310652
 },
+"ITI Engineering": {
+"size": null,
+"checked": 1798750274
+},
 "ITS Logistics": {
 "size": "1,001-5,000",
 "checked": 1798310652
@@ -5998,6 +6018,10 @@
 "Icon": {
 "size": "10,001+",
 "checked": 1790488033
+},
+"Idaho National Laboratory": {
+"size": "1,001-5,000",
+"checked": 1798750274
 },
 "Idaho Power": {
 "size": "1,001-5,000",
@@ -6445,7 +6469,7 @@
 },
 "John Wiley & Sons": {
 "size": null,
-"checked": 1793215632
+"checked": 1798750274
 },
 "Johns Hopkins Applied Physics Laboratory": {
 "size": "5,001-10,000",
@@ -7759,6 +7783,10 @@
 "size": "10,001+",
 "checked": 1790368289
 },
+"Midland Scientific": {
+"size": null,
+"checked": 1798750274
+},
 "Midland States Bank": {
 "size": "501-1,000",
 "checked": 1791314733
@@ -8783,6 +8811,10 @@
 "size": "11-50",
 "checked": 1790488033
 },
+"Overwatch Imaging": {
+"size": "51-200",
+"checked": 1798750274
+},
 "Ovintiv": {
 "size": "1,001-5,000",
 "checked": 1790368289
@@ -9521,7 +9553,7 @@
 },
 "Pyrotek": {
 "size": null,
-"checked": 1796099789
+"checked": 1798750274
 },
 "Q-Block Computing": {
 "size": null,
@@ -9647,6 +9679,10 @@
 "size": "1,001-5,000",
 "checked": 1790488033
 },
+"ROC": {
+"size": "51-200",
+"checked": 1798750274
+},
 "ROCKWOOL Group": {
 "size": "201-500",
 "checked": 1790488033
@@ -9685,7 +9721,7 @@
 },
 "Radius Limited": {
 "size": null,
-"checked": 1796099789
+"checked": 1798750274
 },
 "Ragle Inc": {
 "size": "201-500",
@@ -10249,7 +10285,7 @@
 },
 "SESCO": {
 "size": null,
-"checked": 1796099789
+"checked": 1798750274
 },
 "SHEIN": {
 "size": "10,001+",
@@ -10666,6 +10702,10 @@
 "Shamrock Foods Company": {
 "size": "1,001-5,000",
 "checked": 1796214168
+},
+"Shamrock Trading": {
+"size": "1,001-5,000",
+"checked": 1798750274
 },
 "Shape Corp": {
 "size": "1,001-5,000",
@@ -11355,6 +11395,10 @@
 "size": "1,001-5,000",
 "checked": 1796214168
 },
+"Sungrow": {
+"size": null,
+"checked": 1798750274
+},
 "Sunoco": {
 "size": "1,001-5,000",
 "checked": 1798227710
@@ -11398,6 +11442,10 @@
 "Sweatpals": {
 "size": "11-50",
 "checked": 1790488033
+},
+"Sweetwater": {
+"size": null,
+"checked": 1798750274
 },
 "Swift": {
 "size": "5,001-10,000",
@@ -11819,6 +11867,10 @@
 "size": null,
 "checked": 1797890391
 },
+"The Church of Jesus Christ of Latter-day Saints": {
+"size": null,
+"checked": 1798750274
+},
 "The Clearing House": {
 "size": "201-500",
 "checked": 1797058852
@@ -11870,6 +11922,10 @@
 "The Imagine Group": {
 "size": null,
 "checked": 1798310652
+},
+"The Kresge Foundation": {
+"size": "51-200",
+"checked": 1798750274
 },
 "The MJ Companies": {
 "size": "201-500",
@@ -11930,6 +11986,10 @@
 "The University of Kansas Hospital": {
 "size": "5,001-10,000",
 "checked": 1790488253
+},
+"The Venetian Resort Las Vegas": {
+"size": null,
+"checked": 1798750274
 },
 "The Voleon Group": {
 "size": "51-200",
@@ -12239,6 +12299,10 @@
 "size": "201-500",
 "checked": 1797058852
 },
+"Tucson Electric Power": {
+"size": "1,001-5,000",
+"checked": 1798750274
+},
 "Tulsa County": {
 "size": "1,001-5,000",
 "checked": 1793387313
@@ -12290,6 +12354,14 @@
 "U.S. Bank": {
 "size": "10,001+",
 "checked": 1790368289
+},
+"U.S. Venture": {
+"size": "1,001-5,000",
+"checked": 1798750274
+},
+"UBS": {
+"size": "10,001+",
+"checked": 1798750274
 },
 "UFP Industries": {
 "size": "1,001-5,000",
@@ -12923,6 +12995,10 @@
 "size": "10,001+",
 "checked": 1798501415
 },
+"WK Kellogg Co": {
+"size": null,
+"checked": 1798750274
+},
 "WPP": {
 "size": "10,001+",
 "checked": 1790488033
@@ -13009,7 +13085,7 @@
 },
 "Washington Nationals": {
 "size": null,
-"checked": 1796099789
+"checked": 1798750274
 },
 "Washpost": {
 "size": null,
