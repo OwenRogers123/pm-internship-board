@@ -179,6 +179,10 @@
 "size": "5,001-10,000",
 "checked": 1797333520
 },
+"ASTM International": {
+"size": "501-1,000",
+"checked": 1798838094
+},
 "AT&T": {
 "size": null,
 "checked": 1793215632
@@ -229,7 +233,7 @@
 },
 "Academy Sports + Outdoors": {
 "size": null,
-"checked": 1793128856
+"checked": 1798838094
 },
 "Acadian Asset Management": {
 "size": "201-500",
@@ -302,6 +306,10 @@
 "Addepar": {
 "size": "1,001-5,000",
 "checked": 1794343573
+},
+"Adidas": {
+"size": "10,001+",
+"checked": 1798838094
 },
 "Adient": {
 "size": "10,001+",
@@ -837,7 +845,7 @@
 },
 "Apache Industrial": {
 "size": null,
-"checked": 1794603049
+"checked": 1798838094
 },
 "Apera AI": {
 "size": "51-200",
@@ -1062,6 +1070,10 @@
 "Asana": {
 "size": "1,001-5,000",
 "checked": 1796972626
+},
+"Asbury Automotive Group": {
+"size": "1,001-5,000",
+"checked": 1798838094
 },
 "Ascend Learning": {
 "size": "5,001-10,000",
@@ -2044,8 +2056,8 @@
 "checked": 1790488371
 },
 "Brown University": {
-"size": null,
-"checked": 1793128856
+"size": "5,001-10,000",
+"checked": 1798838094
 },
 "Brown University Health": {
 "size": "1-10",
@@ -2150,6 +2162,10 @@
 "CDM Smith": {
 "size": "5,001-10,000",
 "checked": 1790368289
+},
+"CDPHP": {
+"size": "1,001-5,000",
+"checked": 1798838094
 },
 "CDW Corporation": {
 "size": "10,001+",
@@ -2497,7 +2513,7 @@
 },
 "Center for Internet Security (CIS)": {
 "size": null,
-"checked": 1794266520
+"checked": 1798838094
 },
 "Center for Strategic and International Studies": {
 "size": "1,001-5,000",
@@ -2787,6 +2803,10 @@
 "size": null,
 "checked": 1798397230
 },
+"City of Seattle": {
+"size": "10,001+",
+"checked": 1798838094
+},
 "City of Vancouver": {
 "size": "1,001-5,000",
 "checked": 1790488253
@@ -2962,6 +2982,10 @@
 "Cologix": {
 "size": "501-1,000",
 "checked": 1798501415
+},
+"Colonial Pipeline Company": {
+"size": "1,001-5,000",
+"checked": 1798838094
 },
 "Colorado State University": {
 "size": "10,001+",
@@ -3426,6 +3450,10 @@
 "DZYNE Technologies": {
 "size": null,
 "checked": 1798310652
+},
+"DaVita": {
+"size": "10,001+",
+"checked": 1798838094
 },
 "Daikin Applied": {
 "size": "1,001-5,000",
@@ -4274,6 +4302,10 @@
 "Eurostar International": {
 "size": "1,001-5,000",
 "checked": 1792002588
+},
+"Eutelsat": {
+"size": "1,001-5,000",
+"checked": 1798838094
 },
 "Everest": {
 "size": "501-1,000",
@@ -6277,7 +6309,7 @@
 },
 "International Rescue Committee (IRC)": {
 "size": null,
-"checked": 1795819046
+"checked": 1798838094
 },
 "Internship": {
 "size": null,
@@ -7032,8 +7064,8 @@
 "checked": 1790368289
 },
 "Liberty University": {
-"size": null,
-"checked": 1793128856
+"size": "10,001+",
+"checked": 1798838094
 },
 "Life Fitness": {
 "size": "1,001-5,000",
@@ -7744,8 +7776,8 @@
 "checked": 1798227710
 },
 "Metropolitan State University of Denver": {
-"size": null,
-"checked": 1794266520
+"size": "1,001-5,000",
+"checked": 1798838094
 },
 "Metropolitan Transportation Authority": {
 "size": "1,001-5,000",
@@ -8633,7 +8665,7 @@
 },
 "Occidental Petroleum Corporation (Oxy)": {
 "size": null,
-"checked": 1793128856
+"checked": 1798838094
 },
 "Ocean Spray": {
 "size": "1,001-5,000",
@@ -9023,6 +9055,10 @@
 "size": "51-200",
 "checked": 1794076715
 },
+"Pasco County": {
+"size": null,
+"checked": 1798838094
+},
 "Pason Systems": {
 "size": "501-1,000",
 "checked": 1795292782
@@ -9345,7 +9381,7 @@
 },
 "Portland State University Foundation": {
 "size": null,
-"checked": 1796214168
+"checked": 1798838094
 },
 "Post Holdings": {
 "size": "501-1,000",
@@ -9509,7 +9545,7 @@
 },
 "Prysmian Cables & Systems": {
 "size": null,
-"checked": 1793128856
+"checked": 1798838094
 },
 "PsiQuantum": {
 "size": "501-1,000",
@@ -9674,6 +9710,10 @@
 "RFCUNY": {
 "size": "1,001-5,000",
 "checked": 1790488033
+},
+"RGA Reinsurance Company": {
+"size": null,
+"checked": 1798838094
 },
 "RLI": {
 "size": "1,001-5,000",
@@ -11095,6 +11135,10 @@
 "size": "201-500",
 "checked": 1794871064
 },
+"Southern Tide": {
+"size": "201-500",
+"checked": 1798838094
+},
 "Southwest Airlines": {
 "size": "10,001+",
 "checked": 1790882735
@@ -11367,9 +11411,13 @@
 "size": "51-200",
 "checked": 1792862415
 },
+"Stuller": {
+"size": "1,001-5,000",
+"checked": 1798838094
+},
 "Substrate Bio": {
 "size": null,
-"checked": 1796214168
+"checked": 1798838094
 },
 "Subtotal": {
 "size": "1-10",
@@ -12081,7 +12129,7 @@
 },
 "Tokio Marine North America Services": {
 "size": null,
-"checked": 1796214168
+"checked": 1798838094
 },
 "Tokyo Electron": {
 "size": "11-50",
@@ -13331,6 +13379,10 @@
 "size": "10,001+",
 "checked": 1794603049
 },
+"Wolverine World Wide": {
+"size": "1,001-5,000",
+"checked": 1798838094
+},
 "Wonder": {
 "size": "1,001-5,000",
 "checked": 1790488253
@@ -13380,8 +13432,8 @@
 "checked": 1790488033
 },
 "Woven": {
-"size": null,
-"checked": 1796214168
+"size": "1-10",
+"checked": 1798838094
 },
 "Wurl": {
 "size": "51-200",
