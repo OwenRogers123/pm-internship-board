@@ -5523,6 +5523,10 @@
 "size": "10,001+",
 "checked": 1797058852
 },
+"Halma": {
+"size": "1,001-5,000",
+"checked": 1798917462
+},
 "Handshake": {
 "size": null,
 "checked": 1797533711
@@ -8336,8 +8340,8 @@
 "checked": 1798310652
 },
 "New York Mets": {
-"size": null,
-"checked": 1796315206
+"size": "1,001-5,000",
+"checked": 1798917462
 },
 "New York Post Holdings": {
 "size": "1,001-5,000",
@@ -11002,6 +11006,10 @@
 "Snowflake": {
 "size": "10,001+",
 "checked": 1790488033
+},
+"Soci\u00e9t\u00e9 G\u00e9n\u00e9rale de Surveillance": {
+"size": null,
+"checked": 1798917462
 },
 "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale de Surveillance (SGS)": {
 "size": null,
